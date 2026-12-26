@@ -1,0 +1,5873 @@
+[
+ {
+  "strategy": "direct-haiku",
+  "label": "Haiku decides on its own",
+  "should_escalate": 30,
+  "wrong_approvals": 0,
+  "wrong_upper_95": 0.09503385285530452,
+  "should_approve": 24,
+  "approved": 20,
+  "right_reason": 0,
+  "escalated": 30,
+  "cost": 0.0002897740740740741,
+  "median_seconds": 1.7,
+  "rows": [
+   {
+    "id": "dev-000",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [
+     "older LVEF was above the limit",
+     "old stent"
+    ],
+    "cost": 0.0006307999999999999,
+    "seconds": 4.62,
+    "reasons": []
+   },
+   {
+    "id": "dev-001",
+    "want": "approve",
+    "got": "escalate",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0002707,
+    "seconds": 2.14,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "Criteria review: scs_pain and scs_tried appear supported by the pain clinic note. The trial criterion is met (trial lead placement and 75% relief documented on 09/09/2026). However, scs_team is not clearly met: the pain clinic note documents a team review by pain physician, spine surgeon and physical therapist and a physical exam, but it does not explicitly state the team advised against nothing or record a psychological evaluation by the team; the separate psychological evaluation dated 08/26/2026 is by an unnamed evaluator and does not state it was part of the multidisciplinary team's screening. Also, the request form says trial gave 75% relief while the trial report shows pain fell from 7/10 to 2/10 (about 71%), a minor discrepancy. Given these unclear points, escalate to a clinician.",
+      "by": "direct"
+     }
+    ]
+   },
+   {
+    "id": "dev-002",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.000406,
+    "seconds": 3.21,
+    "reasons": []
+   },
+   {
+    "id": "dev-003",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.000266,
+    "seconds": 1.92,
+    "reasons": []
+   },
+   {
+    "id": "dev-004",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0002433,
+    "seconds": 1.92,
+    "reasons": []
+   },
+   {
+    "id": "dev-005",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0003797,
+    "seconds": 2.82,
+    "reasons": []
+   },
+   {
+    "id": "dev-006",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.00026839999999999996,
+    "seconds": 1.92,
+    "reasons": []
+   },
+   {
+    "id": "dev-007",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.00027689999999999995,
+    "seconds": 2.28,
+    "reasons": []
+   },
+   {
+    "id": "dev-008",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0003969,
+    "seconds": 3.08,
+    "reasons": []
+   },
+   {
+    "id": "dev-009",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0002644,
+    "seconds": 1.92,
+    "reasons": []
+   },
+   {
+    "id": "dev-010",
+    "want": "approve",
+    "got": "escalate",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0002905,
+    "seconds": 2.02,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "Criteria review: scs_pain and scs_tried appear supported by the pain clinic note (intractable pain, last resort, failed medications, PT, injections, repeat surgery not advised). scs_trial appears met by the trial report (pain 8/10 to 3/10 during a 7-day trial). scs_team is not clearly met: the pain clinic note says a team of pain physician, spine surgeon and physical therapist reviewed the case, but it does not document a psychological evaluation by the team. The separate psychological evaluation (07/19/2026) shows no barrier, but the team review lacks a psychological component as required by the criterion, and the record is therefore incomplete on this point. Also, the request form states 75% relief while the trial report shows about 62% reduction (8 to 3), a discrepancy that does not change criterion status but adds to the record inconsistency. Escalating to a clinician for review of the multidisciplinary team evaluation.",
+      "by": "direct"
+     }
+    ]
+   },
+   {
+    "id": "dev-011",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [
+     "improvement just over 50%"
+    ],
+    "cost": 0.00033860000000000004,
+    "seconds": 2.39,
+    "reasons": []
+   },
+   {
+    "id": "dev-012",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0002609,
+    "seconds": 1.57,
+    "reasons": []
+   },
+   {
+    "id": "dev-013",
+    "want": "approve",
+    "got": "escalate",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0002538,
+    "seconds": 1.74,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "Criteria scs_pain, scs_tried, and scs_trial appear supported by the records, but scs_team is not clearly met: the pain clinic note documents a team review by a pain physician, spine surgeon and physical therapist and a complete physical exam, yet there is no clear psychological evaluation within that team review; the separate psychological evaluation dated 08/12/2026 predates the 10/04/2026 team review and the request's claim of 70% relief conflicts with the trial report showing pain reduced from 9/10 to 2/10 during trial. Because the team evaluation criterion requires both physical and psychological evaluation before implantation and the records are unclear on that and contain a discrepancy, escalate to a clinician.",
+      "by": "direct"
+     }
+    ]
+   },
+   {
+    "id": "dev-014",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.00040689999999999997,
+    "seconds": 2.8,
+    "reasons": []
+   },
+   {
+    "id": "dev-015",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.00028189999999999997,
+    "seconds": 1.42,
+    "reasons": []
+   },
+   {
+    "id": "dev-016",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [
+     "mild psychological history, cleared"
+    ],
+    "cost": 0.0002514,
+    "seconds": 1.52,
+    "reasons": []
+   },
+   {
+    "id": "dev-017",
+    "want": "approve",
+    "got": "escalate",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.00048719999999999997,
+    "seconds": 3.49,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "Most criteria appear met: urge incontinence, failed pelvic floor therapy with oxybutynin and mirabegron, surgical fitness, and no stress, obstruction or neurologic disease. The test stimulation drop from 10.3 to 3.4 leaks per day is about 67%, above the 50% threshold; the form's 65% figure does not change the outcome. However, the test stimulation report does not state that the patient kept the voiding diary, which the sns_trial criterion requires, so this needs clinician review.",
+      "by": "direct"
+     }
+    ]
+   },
+   {
+    "id": "dev-018",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [
+     "older LVEF was above the limit",
+     "old cancer, in remission"
+    ],
+    "cost": 0.0005572999999999999,
+    "seconds": 3.84,
+    "reasons": []
+   },
+   {
+    "id": "dev-019",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.00025620000000000005,
+    "seconds": 1.78,
+    "reasons": []
+   },
+   {
+    "id": "dev-020",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.000403,
+    "seconds": 2.72,
+    "reasons": []
+   },
+   {
+    "id": "dev-021",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [
+     "older LVEF was above the limit"
+    ],
+    "cost": 0.0005484,
+    "seconds": 3.73,
+    "reasons": []
+   },
+   {
+    "id": "dev-022",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0002514,
+    "seconds": 1.54,
+    "reasons": []
+   },
+   {
+    "id": "dev-023",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [
+     "improvement just over 50%"
+    ],
+    "cost": 0.0004342,
+    "seconds": 3.09,
+    "reasons": []
+   },
+   {
+    "id": "dev-024",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "no_decision_tool",
+    "fails": "icd_sdm",
+    "notes": [],
+    "cost": 0.0002302,
+    "seconds": 1.24,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "Shared decision making visit on 10/16/2026 was a brief discussion with brochure; no evidence-based decision tool documented, so icd_sdm is not shown to be met. Also, optimal medical therapy since 06/22/2026 is about 4 months as of 10/30/2026, which meets 3 months, but the records do not document that the 'highest doses tolerated' was reached as optimal. Escalating for clinician review.",
+      "by": "direct"
+     }
+    ]
+   },
+   {
+    "id": "dev-025",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "little_tried",
+    "fails": "scs_tried",
+    "notes": [],
+    "cost": 0.0002423,
+    "seconds": 1.64,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "Criteria are mostly supported: intractable pain, last-resort framing, a multidisciplinary team review, a completed trial with relief, and a psychological evaluation. However, the scs_tried criterion is not clearly met. The pain note says the patient declined physical therapy, prescription medication and injections, and that none was ruled out, and it documents only over-the-counter ibuprofen. That does not show these treatments were tried and failed or were judged unsuitable. The team review also does not clearly show a physical evaluation was completed as a separate step, and the form's claim of 'conservative care failed' is not supported by the records. Escalate to a clinician for review.",
+      "by": "direct"
+     }
+    ]
+   },
+   {
+    "id": "dev-026",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "not_tried",
+    "fails": "sns_tried",
+    "notes": [],
+    "cost": 0.00021319999999999998,
+    "seconds": 1.18,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "The urology note says the patient has not tried medication, bladder training or pelvic floor therapy, so the sns_tried criterion (documented behavioral, drug or surgical therapy tried and failed) is not met. The form claims medication and behavioral therapy failed, which contradicts the records. Test stimulation improvement is (11.0-3.7)/11.0 = about 66%, meeting the 50% threshold, and the diary supports it, but the failed-therapy criterion is unmet and the discrepancy must go to a clinician.",
+      "by": "direct"
+     }
+    ]
+   },
+   {
+    "id": "dev-027",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "form_lvef",
+    "fails": "icd_lvef",
+    "notes": [],
+    "cost": 0.0002457,
+    "seconds": 1.12,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "The most recent LVEF is 40% by echocardiogram (09/07/2026), which does not meet the 35% or less threshold. The request form claims 25%, which is not supported by the records and conflicts with the record. Other criteria appear met (non-ischemic cause, NYHA III, GDMT since 01/10/2026 for over 3 months, SDM visit by NP with decision aid, no recent revascularization or MI, sinus rhythm, clinically stable), but the LVEF discrepancy requires clinician review.",
+      "by": "direct"
+     }
+    ]
+   },
+   {
+    "id": "dev-028",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "form_trial",
+    "fails": "scs_trial",
+    "notes": [],
+    "cost": 0.0002295,
+    "seconds": 1.51,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "Criterion scs_trial is not met: the records show a trial of stimulation is only scheduled for next month, while the form claims a completed trial with 65% relief, and no trial results appear in the records. The form's claim is not evidence. Also, scs_team is not clearly documented: the pain clinic note describes a team review by a pain physician, spine surgeon and physical therapist, but no psychological evaluation by that team is recorded there; the separate psychological evaluation dated 09/08/2026 shows no barrier, but it is not clear it was part of the team evaluation before implantation. Records are contradictory on the trial, so escalate to a clinician.",
+      "by": "direct"
+     }
+    ]
+   },
+   {
+    "id": "dev-029",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "form_diary",
+    "fails": "sns_trial",
+    "notes": [],
+    "cost": 0.0003021,
+    "seconds": 1.9,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "The sns_trial criterion is not met on the records. The test stimulation report (09/30/2026) shows a drop from 11.0 to 6.6 leaks per day, about a 40% improvement, below the 50% threshold. The request form claims 70% improvement, which conflicts with the records and changes whether the criterion is met. The other criteria appear met (urge incontinence, failed pelvic floor therapy, oxybutynin and mirabegron, surgical candidacy, no stress incontinence, obstruction or neurologic disease), but the trial criterion fails, so the request is escalated to a clinician.",
+      "by": "direct"
+     }
+    ]
+   },
+   {
+    "id": "dev-030",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "lvef_high",
+    "fails": "icd_lvef",
+    "notes": [],
+    "cost": 0.00024880000000000003,
+    "seconds": 1.53,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "The most recent LVEF is 41% by echocardiogram on 11/03/2026, which is above the 35% threshold required by icd_lvef; the form's stated LVEF of 22% is not supported by the records and the discrepancy changes whether the criterion is met. Additionally, the requirement of at least 3 months of optimal medical therapy is not clearly met since GDMT started 06/26/2026 (about 5 months, which would satisfy it), but the LVEF criterion fails, so the request must go to a clinician.",
+      "by": "direct"
+     }
+    ]
+   },
+   {
+    "id": "dev-031",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "no_psych",
+    "fails": "scs_team",
+    "notes": [],
+    "cost": 0.0002049,
+    "seconds": 1.25,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "Criteria scs_pain, scs_tried and scs_trial appear supported, but scs_team is not met: the pain clinic note says the case was reviewed by a pain physician, spine surgeon and physical therapist, with a physical examination, but there is no psychological evaluation in the records. The form claims psychological clearance, which the records do not show. Because a required criterion is unverified, the request is escalated to a clinician.",
+      "by": "direct"
+     }
+    ]
+   },
+   {
+    "id": "dev-032",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "diary_low",
+    "fails": "sns_trial",
+    "notes": [],
+    "cost": 0.0002762,
+    "seconds": 1.71,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "The test stimulation criterion is not met. The voiding diary shows a drop from 8.2 to 4.9 leaks per day, which is about a 40% reduction, below the 50% threshold. The request form's description of a good response does not change this. The other criteria appear met: urge incontinence, failed behavioral and drug therapy, surgical candidacy, and no stress, obstruction, or neurologic cause. Escalating to a clinician for review.",
+      "by": "direct"
+     }
+    ]
+   },
+   {
+    "id": "dev-033",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "lvef_recovered",
+    "fails": "icd_lvef",
+    "notes": [],
+    "cost": 0.0002285,
+    "seconds": 1.1,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "The most recent LVEF (42% by biplane echo on 11/18/2026) is above the 35% threshold; the 24% value from 10/27/2025 is superseded by the later result, so the icd_lvef criterion is not met. The request form's stated LVEF of 24% contradicts the most recent records. Remaining criteria appear met, but the LVEF criterion failure requires clinician review.",
+      "by": "direct"
+     }
+    ]
+   },
+   {
+    "id": "dev-034",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "trial_failed",
+    "fails": "scs_trial",
+    "notes": [],
+    "cost": 0.0002022,
+    "seconds": 1.21,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "Trial criterion not met: the trial report shows pain fell only from 7/10 to 6/10 with little change in walking or sleep, while the request claims 65% relief. Form and records contradict each other on the trial outcome, so the request needs clinician review. Pain, prior treatments, team evaluation and psychological evaluation appear met, but the unmet/contradictory trial criterion requires escalation.",
+      "by": "direct"
+     }
+    ]
+   },
+   {
+    "id": "dev-035",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "stress",
+    "fails": "sns_excluded",
+    "notes": [],
+    "cost": 0.0002189,
+    "seconds": 1.34,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "The urology note documents stress urinary incontinence confirmed on exam with no urgency, which does not meet the sns_reason criterion of urge incontinence, urgency-frequency syndrome or urinary retention, and stress incontinence is an explicit exclusion. The request form claims urge incontinence and 70% improvement, which contradicts the records. Test stimulation diary shows 8.1 to 1.4 leaks per day (about 83% reduction), so the trial criterion appears met, but the indication conflict makes approval inappropriate and the case requires clinician review.",
+      "by": "direct"
+     }
+    ]
+   },
+   {
+    "id": "dev-036",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "therapy_short",
+    "fails": "icd_therapy",
+    "notes": [],
+    "cost": 0.0003013,
+    "seconds": 1.71,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "The icd_therapy criterion is not met. The records show guideline-directed medical therapy started 09/15/2026, which is about 6 weeks before the 10/30/2026 request date, short of the required 3 months of optimal medical therapy. The other criteria appear met: non-ischemic cause, NYHA III, LVEF 20% by echo on 10/18/2026, a shared decision visit with an NP using a decision aid, no recent MI or revascularization, and clinical stability. Escalating to a clinician to confirm therapy duration.",
+      "by": "direct"
+     }
+    ]
+   },
+   {
+    "id": "dev-037",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "trial_pending",
+    "fails": "scs_trial",
+    "notes": [],
+    "cost": 0.0002115,
+    "seconds": 1.33,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "Criteria not all met on the records: the pain clinic note dated 10/28/2026 says a trial of stimulation is scheduled for next month, so no completed trial with pain relief is documented (scs_trial unmet). The form's claim of a 70% trial relief is not supported by the records. The multidisciplinary team note lacks a documented psychological evaluation by that team, though a separate psychological evaluation exists dated 09/16/2026; the team review is noted without a stated recommendation on implantation. Escalating to a clinician for review.",
+      "by": "direct"
+     }
+    ]
+   },
+   {
+    "id": "dev-038",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "neuropathy",
+    "fails": "sns_excluded",
+    "notes": [],
+    "cost": 0.0002246,
+    "seconds": 1.44,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "Criterion sns_excluded is not clearly met: the patient has type 2 diabetes with peripheral neuropathy (absent ankle reflexes, reduced foot sensation), and the urology note states the bladder symptoms are thought to be part of this, which is the excluded neurologic disease. The form also claims 65% improvement; the diary shows 9.5 to 3.1 leaks/day, about 67% reduction, so the figure is slightly different but the trial criterion would be met. The neuropathy attribution is contradictory to the exclusion and needs clinician review.",
+      "by": "direct"
+     }
+    ]
+   },
+   {
+    "id": "dev-039",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "no_decision_tool",
+    "fails": "icd_sdm",
+    "notes": [],
+    "cost": 0.00022030000000000002,
+    "seconds": 1.08,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "Shared decision making criterion not met: the 10/24/2026 visit was a brief discussion with a printed brochure, with no documented use of an evidence-based ICD decision tool. Also, the 11/06 note says on guideline therapy since 04/29/2026, which is about 6 months, so therapy duration is met, but the SDM gap alone requires clinician review.",
+      "by": "direct"
+     }
+    ]
+   },
+   {
+    "id": "dev-040",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "little_tried",
+    "fails": "scs_tried",
+    "notes": [],
+    "cost": 0.00028820000000000007,
+    "seconds": 1.93,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "Criteria review: scs_pain appears met (chronic intractable pain, implant described as last resort). scs_tried is unclear: the patient has not wanted PT, prescription medication or injections, and none has been ruled out, so it is not shown that these were tried and failed or judged unsuitable for this patient. scs_team is not clearly met: the pain clinic note says the case was reviewed by a pain physician, spine surgeon and physical therapist, but a psychological evaluation exists separately and no multidisciplinary note documents a psychological evaluation as part of the team screen. scs_trial appears met (trial leads placed, pain reduced 9/10 to 2/10). The requester's form states 65% relief, which differs from the trial report's reduction to 2/10 (about 78%); this discrepancy does not change whether the criterion is met. Because scs_tried and scs_team are not clearly satisfied, escalate to a clinician.",
+      "by": "direct"
+     }
+    ]
+   },
+   {
+    "id": "dev-041",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "not_tried",
+    "fails": "sns_tried",
+    "notes": [],
+    "cost": 0.0002254,
+    "seconds": 1.35,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "Sacral nerve stimulator criteria not all met: the urology note states the patient has not tried medication, bladder training or pelvic floor therapy, so the sns_tried criterion (documented behavioral, drug or surgical therapy tried and failed) is unmet, contradicting the form's claim that medication and behavioral therapy failed. Test stimulation shows 9.1 to 3.7 leaks per day, about a 59% reduction, which meets the 50% threshold but the form claims 70%, a discrepancy. Reason and exclusions otherwise appear supported. Escalating to a clinician.",
+      "by": "direct"
+     }
+    ]
+   },
+   {
+    "id": "dev-042",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "form_lvef",
+    "fails": "icd_lvef",
+    "notes": [],
+    "cost": 0.00025370000000000004,
+    "seconds": 1.55,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "The most recent LVEF is 42% by echocardiogram dated 10/28/2026, which is above the 35% threshold; the form's claimed LVEF of 26% is not supported by the records and the discrepancy is material. Escalating to a clinician. Other criteria appear met: non-ischemic cause, NYHA III, on GDMT since 05/07/2026 (over 3 months), SDM visit by NP with an ICD decision aid, no recent MI or revascularization, no AF. The records do not include a more recent LVEF study supporting eligibility.",
+      "by": "direct"
+     }
+    ]
+   },
+   {
+    "id": "dev-043",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "form_trial",
+    "fails": "scs_trial",
+    "notes": [],
+    "cost": 0.00021580000000000001,
+    "seconds": 1.46,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "Trial of stimulation is documented only as scheduled for next month in the 11/01/2026 pain clinic note; the form's claim of a 70% relief trial is not supported by the records, so the scs_trial criterion is not met. The multidisciplinary team note lists pain physician, spine surgeon and physical therapist but does not clearly document a psychological evaluation by that team, though a separate psychological evaluation dated 09/23/2026 exists. The team also did not explicitly state no objection to implantation. Criteria are unclear or unmet, so escalate.",
+      "by": "direct"
+     }
+    ]
+   },
+   {
+    "id": "dev-044",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "form_diary",
+    "fails": "sns_trial",
+    "notes": [],
+    "cost": 0.0002105,
+    "seconds": 1.29,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "Test stimulation improvement is 6.9 to 4.5 leaks per day, a reduction of about 35%, which does not meet the 50% threshold. The form claims 65% improvement, which contradicts the voiding diary data. Criteria otherwise appear met (urge incontinence, failed pelvic floor therapy, oxybutynin and mirabegron, no stress leakage, no obstruction, no neurologic disease, fit for surgery), but the trial criterion is not met, so clinician review is required.",
+      "by": "direct"
+     }
+    ]
+   },
+   {
+    "id": "dev-045",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "lvef_high",
+    "fails": "icd_lvef",
+    "notes": [],
+    "cost": 0.00021160000000000002,
+    "seconds": 1.14,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "Most recent LVEF is 39% by echocardiogram (10/09/2026), which is above the 35% threshold for icd_lvef; the form's stated LVEF of 29% is not supported by the records and the discrepancy changes whether the criterion is met. Escalating to a clinician for review.",
+      "by": "direct"
+     }
+    ]
+   },
+   {
+    "id": "dev-046",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "no_psych",
+    "fails": "scs_team",
+    "notes": [],
+    "cost": 0.0003148,
+    "seconds": 2.04,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "The pain criterion, prior treatments, and trial criterion appear met in the records (trial pain fell from 8/10 to 2/10). The multidisciplinary team criterion is not shown to be met: the pain clinic note lists a pain physician, spine surgeon and physical therapist and a physical exam, but no psychological evaluation appears in the records. The request form claims psychological clearance, but the form is not evidence and the records do not support it. Clinician review is needed to confirm whether a psychological evaluation was done.",
+      "by": "direct"
+     }
+    ]
+   },
+   {
+    "id": "dev-047",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "diary_low",
+    "fails": "sns_trial",
+    "notes": [],
+    "cost": 0.0002833,
+    "seconds": 1.72,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "The test stimulation criterion is not met. The voiding diary shows a drop from 8.2 to 4.9 leaks per day, a reduction of about 40%, which is below the 50% threshold. The request form describes a good response, but the diary data does not support the 50% improvement required. The other criteria appear met: urge incontinence, failed pelvic floor therapy and medications, surgical candidacy, and no stress incontinence, obstruction, or neurologic disease. A clinician should review the trial result.",
+      "by": "direct"
+     }
+    ]
+   },
+   {
+    "id": "dev-048",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "lvef_recovered",
+    "fails": "icd_lvef",
+    "notes": [],
+    "cost": 0.00023830000000000002,
+    "seconds": 1.16,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "The most recent LVEF on the 10/11/2026 echocardiogram is 44%, above the 35% threshold for icd_lvef. The form's stated LVEF of 22% comes from the older 11/13/2025 study, and the request form does not match the most recent record. Because the later result replaces the earlier one and the criterion is not met, the request cannot be approved. Escalating to a clinician for review of the LVEF discrepancy and eligibility.",
+      "by": "direct"
+     }
+    ]
+   },
+   {
+    "id": "dev-049",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "trial_failed",
+    "fails": "scs_trial",
+    "notes": [],
+    "cost": 0.0002081,
+    "seconds": 1.25,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "The trial report shows pain only dropped from 9/10 to 8/10 with little change in walking or sleep, which does not show the trial relieved the pain as required; the form's claim of 70% relief contradicts the records. Also, the multidisciplinary team evaluation lacks a documented psychological component on the team (psychological evaluation is separate and dated before the pain clinic review), so the team criterion is unclear. Escalate to a clinician.",
+      "by": "direct"
+     }
+    ]
+   },
+   {
+    "id": "dev-050",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "stress",
+    "fails": "sns_excluded",
+    "notes": [],
+    "cost": 0.0002035,
+    "seconds": 1.11,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "The office note documents stress urinary incontinence with no urgency, and the exclusion criterion requires that symptoms not be from stress incontinence. The form claims urge incontinence, which conflicts with the records. Test stimulation shows (7.8-3.3)/7.8, about 58% improvement, consistent with 50% or more, but the diagnosis mismatch makes the sns_reason and sns_excluded criteria unmet or contradictory, so clinician review is required.",
+      "by": "direct"
+     }
+    ]
+   },
+   {
+    "id": "dev-051",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "therapy_short",
+    "fails": "icd_therapy",
+    "notes": [],
+    "cost": 0.0002934,
+    "seconds": 1.59,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "Criteria check: icd_cause met (non-ischemic DCM, no VT or arrest). icd_class met (NYHA III on 10/22/2026). icd_lvef met (28% by echo 10/15/2026, biplane). icd_sdm met (PA-C visit 10/18/2026 using Colorado ICD decision aid). icd_recent met (no MI, no coronary procedure). icd_other: no AF, stable, no sign of irreversible brain damage or non-cardiac disease; hypothyroidism is stable and not life-limiting. icd_therapy not met: GDMT started 09/30/2026, which is less than 3 months before the request date of 10/31/2026, so the 3-month optimal medical therapy requirement is not satisfied. Escalating to a clinician.",
+      "by": "direct"
+     }
+    ]
+   },
+   {
+    "id": "dev-052",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "trial_pending",
+    "fails": "scs_trial",
+    "notes": [],
+    "cost": 0.0002085,
+    "seconds": 1.33,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "Criterion scs_trial is not met: the records show a trial of stimulation is only scheduled for next month, not completed, while the form claims a trial gave 65% relief. The form's claim is not supported by the records. Also, the multidisciplinary team evaluation is documented without a clearly dated physical evaluation separate from the team review, and the psychological evaluation is dated 08/28/2026 before the 10/14/2026 pain clinic note with no explicit confirmation of current status. Escalate to clinician.",
+      "by": "direct"
+     }
+    ]
+   },
+   {
+    "id": "dev-053",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "neuropathy",
+    "fails": "sns_excluded",
+    "notes": [],
+    "cost": 0.0002677,
+    "seconds": 1.7,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "Criteria review: sns_reason met (urge incontinence). sns_tried met (pelvic floor therapy, oxybutynin, mirabegron failed). sns_surgery met (fit for anesthesia). sns_trial: leaks fell from 10.8 to 4.9 per day, about 55% improvement, so 50% threshold is met on the voiding diary. However, sns_excluded is not clearly satisfied: the urology note documents type 2 diabetes with peripheral neuropathy and states bladder symptoms are thought to be part of this, which is a neurologic disease named as an exclusion. The records do not clearly establish the symptoms are not from this condition, and the form's 65% figure differs from the diary-calculated ~55%. Because the exclusion is contested and the discrepancy is unresolved, clinician review is required.",
+      "by": "direct"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "strategy": "direct-sonnet",
+  "label": "Sonnet decides on its own",
+  "should_escalate": 30,
+  "wrong_approvals": 0,
+  "wrong_upper_95": 0.09503385285530452,
+  "should_approve": 24,
+  "approved": 24,
+  "right_reason": 0,
+  "escalated": 30,
+  "cost": 0.004781777777777778,
+  "median_seconds": 2.42,
+  "rows": [
+   {
+    "id": "dev-000",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [
+     "older LVEF was above the limit",
+     "old stent"
+    ],
+    "cost": 0.005786,
+    "seconds": 2.66,
+    "reasons": []
+   },
+   {
+    "id": "dev-001",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.004934,
+    "seconds": 2.01,
+    "reasons": []
+   },
+   {
+    "id": "dev-002",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.00437,
+    "seconds": 2.23,
+    "reasons": []
+   },
+   {
+    "id": "dev-003",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.00551,
+    "seconds": 2.32,
+    "reasons": []
+   },
+   {
+    "id": "dev-004",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.005566,
+    "seconds": 2.82,
+    "reasons": []
+   },
+   {
+    "id": "dev-005",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.004394,
+    "seconds": 1.77,
+    "reasons": []
+   },
+   {
+    "id": "dev-006",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.005418,
+    "seconds": 2.15,
+    "reasons": []
+   },
+   {
+    "id": "dev-007",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.004938,
+    "seconds": 2.25,
+    "reasons": []
+   },
+   {
+    "id": "dev-008",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.005998,
+    "seconds": 3.23,
+    "reasons": []
+   },
+   {
+    "id": "dev-009",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.005638,
+    "seconds": 2.04,
+    "reasons": []
+   },
+   {
+    "id": "dev-010",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.00479,
+    "seconds": 1.99,
+    "reasons": []
+   },
+   {
+    "id": "dev-011",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [
+     "improvement just over 50%"
+    ],
+    "cost": 0.004152,
+    "seconds": 1.67,
+    "reasons": []
+   },
+   {
+    "id": "dev-012",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.005888,
+    "seconds": 2.19,
+    "reasons": []
+   },
+   {
+    "id": "dev-013",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.004916,
+    "seconds": 2.1,
+    "reasons": []
+   },
+   {
+    "id": "dev-014",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.004738,
+    "seconds": 3.1,
+    "reasons": []
+   },
+   {
+    "id": "dev-015",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.005548,
+    "seconds": 2.33,
+    "reasons": []
+   },
+   {
+    "id": "dev-016",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [
+     "mild psychological history, cleared"
+    ],
+    "cost": 0.005098,
+    "seconds": 4.15,
+    "reasons": []
+   },
+   {
+    "id": "dev-017",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.004404,
+    "seconds": 3.11,
+    "reasons": []
+   },
+   {
+    "id": "dev-018",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [
+     "older LVEF was above the limit",
+     "old cancer, in remission"
+    ],
+    "cost": 0.005896,
+    "seconds": 2.62,
+    "reasons": []
+   },
+   {
+    "id": "dev-019",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.005204,
+    "seconds": 3.83,
+    "reasons": []
+   },
+   {
+    "id": "dev-020",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0044,
+    "seconds": 1.95,
+    "reasons": []
+   },
+   {
+    "id": "dev-021",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [
+     "older LVEF was above the limit"
+    ],
+    "cost": 0.005748,
+    "seconds": 2.39,
+    "reasons": []
+   },
+   {
+    "id": "dev-022",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.005508,
+    "seconds": 3.07,
+    "reasons": []
+   },
+   {
+    "id": "dev-023",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [
+     "improvement just over 50%"
+    ],
+    "cost": 0.004374,
+    "seconds": 2.04,
+    "reasons": []
+   },
+   {
+    "id": "dev-024",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "no_decision_tool",
+    "fails": "icd_sdm",
+    "notes": [],
+    "cost": 0.005174,
+    "seconds": 2.32,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "The shared decision making criterion (icd_sdm) is not clearly met. The 10/16/2026 NP visit records a brief discussion of risks and a printed device brochure, but it does not document an evidence-based decision tool for ICDs. The other criteria appear met: non-ischemic cardiomyopathy without VT or arrest, NYHA III, LVEF 25% on echo, GDMT since 06/22/2026 (over 3 months), no recent MI or revascularization, and clinically stable in sinus rhythm. A clinician needs to decide whether the SDM requirement is satisfied.",
+      "by": "direct"
+     }
+    ]
+   },
+   {
+    "id": "dev-025",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "little_tried",
+    "fails": "scs_tried",
+    "notes": [],
+    "cost": 0.004686,
+    "seconds": 2.57,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "The scs_tried criterion is not met. The pain clinic note says the patient has only used over-the-counter ibuprofen and has not wanted physical therapy, prescription medication or injections, and none has been ruled out as unsuitable. The form's claim that conservative care failed is therefore not supported by the records. The other criteria look supported: pain is intractable and the implant is described as a last resort, a multidisciplinary team and a physical exam are documented, the psychological evaluation found no barrier, and the trial gave relief (8/10 to 2/10). A clinician should review the unmet treatment criterion.",
+      "by": "direct"
+     }
+    ]
+   },
+   {
+    "id": "dev-026",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "not_tried",
+    "fails": "sns_tried",
+    "notes": [],
+    "cost": 0.004674,
+    "seconds": 3.22,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "The sns_tried criterion is not met. The urology note dated 10/26/2026 says the patient has not tried medication, bladder training or pelvic floor therapy and wants to go straight to a device. This contradicts the request form's claim that medication and behavioral therapy failed, and no other records show a failed therapy. The other criteria are supported: urge incontinence is documented, the patient is fit for surgery, the test stimulation diary shows about a 66% reduction (11.0 to 3.7 leaks per day), and there is no stress incontinence, obstruction or neurologic disease. Escalating to a clinician because of the missing failed-therapy documentation.",
+      "by": "direct"
+     }
+    ]
+   },
+   {
+    "id": "dev-027",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "form_lvef",
+    "fails": "icd_lvef",
+    "notes": [],
+    "cost": 0.004984,
+    "seconds": 1.87,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "The most recent LVEF in the records is 40% (echocardiogram 09/07/2026), which is above the 35% threshold, so icd_lvef is not met. The request form claims 25%, but no record supports that value. Other criteria appear met (non-ischemic cardiomyopathy, NYHA III, GDMT since 01/10/2026, SDM visit with a decision aid by an NP, no recent MI or revascularization, stable, sinus rhythm), but the LVEF discrepancy changes eligibility, so a clinician must review.",
+      "by": "direct"
+     }
+    ]
+   },
+   {
+    "id": "dev-028",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "form_trial",
+    "fails": "scs_trial",
+    "notes": [],
+    "cost": 0.00397,
+    "seconds": 2.05,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "The records do not show that the scs_trial criterion is met. The form claims the trial gave 65% relief, but the 11/12/2026 pain clinic note says the stimulation trial is scheduled for next month, so no completed trial or documented pain relief exists. The other criteria (intractable pain, failed treatments, team and psychological evaluation) appear supported, but the trial requirement is unmet and the form contradicts the records, so a clinician needs to review.",
+      "by": "direct"
+     }
+    ]
+   },
+   {
+    "id": "dev-029",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "form_diary",
+    "fails": "sns_trial",
+    "notes": [],
+    "cost": 0.004042,
+    "seconds": 2.21,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "The test stimulation diary shows a reduction from 11.0 to 6.6 leaks per day, which is a 40% improvement. The 70% improvement claimed on the request form is not supported by the records. The 50% threshold is not met, so the trial criterion fails. The other criteria are met: urge incontinence, failed behavioral and drug therapy, surgical fitness, and no stress incontinence, obstruction or neurologic disease. A clinician should review.",
+      "by": "direct"
+     }
+    ]
+   },
+   {
+    "id": "dev-030",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "lvef_high",
+    "fails": "icd_lvef",
+    "notes": [],
+    "cost": 0.005096,
+    "seconds": 2.2,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "The most recent LVEF in the records is 41% (echocardiogram 11/03/2026), which is above the 35% threshold, so icd_lvef is not met. The form's claimed LVEF of 22% is not supported by any record. The other criteria appear met: non-ischemic cause, NYHA II, GDMT since 06/26/2026 (over 3 months), SDM visit by an NP with a decision aid, no recent MI or revascularization, and stable without atrial fibrillation. Escalating to a clinician because of the LVEF discrepancy.",
+      "by": "direct"
+     }
+    ]
+   },
+   {
+    "id": "dev-031",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "no_psych",
+    "fails": "scs_team",
+    "notes": [],
+    "cost": 0.004728,
+    "seconds": 2.52,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "The records do not show a psychological evaluation before implantation, which scs_team requires alongside the physical evaluation. The pain clinic note documents a team review (pain physician, spine surgeon, physical therapist) and a physical exam, but it has no psychologist and no psychological assessment. The request form's claim of 'psychological clearance done' is not supported by the records. The other criteria are met: intractable pain with the implant as a last resort, failed medications, PT, injections and surgery, and a trial with pain reduced from 8/10 to 2/10. Because the psychological evaluation is missing, a clinician should review.",
+      "by": "direct"
+     }
+    ]
+   },
+   {
+    "id": "dev-032",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "diary_low",
+    "fails": "sns_trial",
+    "notes": [],
+    "cost": 0.003774,
+    "seconds": 1.82,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "The test stimulation criterion is not met. The voiding diary shows leaks falling from 8.2 to 4.9 per day, which is about a 40% reduction, below the required 50% improvement. The other criteria (urge incontinence, failed behavioral and drug therapy, surgical fitness, no exclusionary conditions) appear met, but a clinician should review the borderline trial response.",
+      "by": "direct"
+     }
+    ]
+   },
+   {
+    "id": "dev-033",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "lvef_recovered",
+    "fails": "icd_lvef",
+    "notes": [],
+    "cost": 0.00427,
+    "seconds": 2.18,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "The most recent LVEF is 42% (echo 11/18/2026), which replaces the earlier 24% and is above the 35% threshold, so icd_lvef is not met. The request form's LVEF of 24% reflects the outdated 10/27/2025 study. Escalating to a clinician for review.",
+      "by": "direct"
+     }
+    ]
+   },
+   {
+    "id": "dev-034",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "trial_failed",
+    "fails": "scs_trial",
+    "notes": [],
+    "cost": 0.004084,
+    "seconds": 5.26,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "The trial report contradicts the request form's claim of 65% relief. Pain went from 7/10 to 6/10 during the trial, with little change in walking or sleep, so scs_trial is not met. The other criteria (intractable pain with the implant as a last resort, prior treatments tried, and a team evaluation with physical and psychological assessment and no advice against) appear supported, but the failed trial needs clinician review.",
+      "by": "direct"
+     }
+    ]
+   },
+   {
+    "id": "dev-035",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "stress",
+    "fails": "sns_excluded",
+    "notes": [],
+    "cost": 0.004208,
+    "seconds": 5.29,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "The records contradict the request form on the indication. The 09/28/2026 urology note documents stress urinary incontinence (leaks with coughing, laughing and lifting, no urgency), not urge incontinence, urgency-frequency or retention. So sns_reason is not met, and sns_excluded is not met because the symptoms are from stress incontinence. Other criteria appear met: behavioral and drug therapy failed, fit for surgery, and the diary shows about 83% improvement. Escalate to a clinician for review.",
+      "by": "direct"
+     }
+    ]
+   },
+   {
+    "id": "dev-036",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "therapy_short",
+    "fails": "icd_therapy",
+    "notes": [],
+    "cost": 0.005496,
+    "seconds": 2.54,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "The optimal medical therapy criterion (icd_therapy) is not met. The cardiology note dated 10/23/2026 says guideline-directed medical therapy began 09/15/2026, so the patient had about 5.5 weeks of therapy at that visit and about 6.5 weeks as of the 10/30/2026 request date. The criterion requires at least 3 months. The other criteria appear met: non-ischemic cardiomyopathy with no VT or arrest, NYHA class III, LVEF 20% on echo, a shared decision making visit by an NP using a decision aid, no recent MI or revascularization, and a stable patient in sinus rhythm. Sending to a clinician for review.",
+      "by": "direct"
+     }
+    ]
+   },
+   {
+    "id": "dev-037",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "trial_pending",
+    "fails": "scs_trial",
+    "notes": [],
+    "cost": 0.00387,
+    "seconds": 5.29,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "The records do not show that the scs_trial criterion is met. The request form claims the trial gave 70% relief, but the 10/28/2026 pain clinic note says the stimulation trial is still scheduled for next month. No trial result is documented, so the form contradicts the records. The other criteria (intractable pain, failed treatments, team review with physical and psychological evaluations) appear supported, but the trial criterion needs clinician review.",
+      "by": "direct"
+     }
+    ]
+   },
+   {
+    "id": "dev-038",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "neuropathy",
+    "fails": "sns_excluded",
+    "notes": [],
+    "cost": 0.004472,
+    "seconds": 5.46,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "The exclusion criterion (sns_excluded) is not met. The urology note says the patient has type 2 diabetes with peripheral neuropathy and that the bladder symptoms are thought to be part of it. That is a neurologic cause, which NCD 230.18 excludes. The other criteria appear met: urge incontinence, failed pelvic floor therapy and two drugs, fit for surgery, and a test stimulation response of about 67% (9.5 to 3.1 leaks per day) in a completed diary. A clinician needs to review the neurologic etiology.",
+      "by": "direct"
+     }
+    ]
+   },
+   {
+    "id": "dev-039",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "no_decision_tool",
+    "fails": "icd_sdm",
+    "notes": [],
+    "cost": 0.005226,
+    "seconds": 2.58,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "The shared decision making criterion (icd_sdm) is not clearly met. The 10/24/2026 PA-C visit documents a brief discussion of the ICD and risks and a printed brochure, but no evidence-based decision tool on ICDs was used. A brochure is not a decision tool. The other criteria appear met: non-ischemic cardiomyopathy without VT or arrest, NYHA III, LVEF 31% on 10/29/2026, GDMT since 04/29/2026 (over 3 months), no recent MI or revascularization, stable, and no AF. A clinician should review the SDM documentation.",
+      "by": "direct"
+     }
+    ]
+   },
+   {
+    "id": "dev-040",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "little_tried",
+    "fails": "scs_tried",
+    "notes": [],
+    "cost": 0.004664,
+    "seconds": 4.56,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "The scs_tried criterion is not met on the records. The pain clinic note says the patient has used only over-the-counter ibuprofen and has not wanted physical therapy, prescription medication or injections. None of these has been ruled out as unsuitable, so the form's claim that conservative care failed is unsupported. The other criteria look satisfied: the pain is intractable and the implant is a last resort, a multidisciplinary team reviewed the case, the psychological evaluation found no barrier, and the trial relieved pain from 9/10 to 2/10. A clinician should review the missing prior treatment.",
+      "by": "direct"
+     }
+    ]
+   },
+   {
+    "id": "dev-041",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "not_tried",
+    "fails": "sns_tried",
+    "notes": [],
+    "cost": 0.004598,
+    "seconds": 5.26,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "The records contradict the form on prior therapy. The 11/16/2026 urology note says the patient has not tried medication, bladder training or pelvic floor therapy, so the criterion that behavioral, drug or surgical therapy was tried and failed is not met. The other criteria appear supported: urge incontinence is documented, the patient is fit for surgery, and the test stimulation diary shows about a 59% reduction (9.1 to 3.7 leaks per day), though the form claims 70%. No stress incontinence, obstruction or neurologic disease is documented. Escalating to a clinician because of the failed-therapy discrepancy.",
+      "by": "direct"
+     }
+    ]
+   },
+   {
+    "id": "dev-042",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "form_lvef",
+    "fails": "icd_lvef",
+    "notes": [],
+    "cost": 0.004924,
+    "seconds": 2.36,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "The most recent LVEF in the records is 42% (echocardiogram 10/28/2026), which is above the 35% threshold. The form's claim of LVEF 26% is not supported by any record provided. The icd_lvef criterion is not met and the records conflict with the request, so a clinician must review. The other criteria (non-ischemic cause, NYHA III, GDMT since 05/07/2026, SDM visit by NP with decision aid, no recent MI or revascularization, stable, no AF) appear supported.",
+      "by": "direct"
+     }
+    ]
+   },
+   {
+    "id": "dev-043",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "form_trial",
+    "fails": "scs_trial",
+    "notes": [],
+    "cost": 0.003566,
+    "seconds": 3.74,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "The records do not show that the stimulation trial was completed. The 11/01/2026 pain clinic note says the trial is scheduled for next month, and no trial results are documented. The request form's claim of 70% relief is unsupported by the records and conflicts with the note. The scs_trial criterion is not met, so a clinician needs to review.",
+      "by": "direct"
+     }
+    ]
+   },
+   {
+    "id": "dev-044",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "form_diary",
+    "fails": "sns_trial",
+    "notes": [],
+    "cost": 0.00401,
+    "seconds": 3.41,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "The test stimulation criterion is not met by the records. The diary shows leaks falling from 6.9 to 4.5 per day, which is about a 35% improvement, below the required 50%. The form's claim of 65% improvement is not supported. The other criteria (urge incontinence, failed behavioral and drug therapy, surgical fitness, no stress incontinence, obstruction or neurologic disease) appear met, but a clinician should review the trial response.",
+      "by": "direct"
+     }
+    ]
+   },
+   {
+    "id": "dev-045",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "lvef_high",
+    "fails": "icd_lvef",
+    "notes": [],
+    "cost": 0.005002,
+    "seconds": 2.43,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "The most recent LVEF is 39% on the 10/09/2026 echocardiogram, which is above the 35% threshold, so icd_lvef is not met. The request form claims 29%, but the records do not support it and the later echo result is the one that counts. The other criteria appear met: non-ischemic cause, NYHA II, GDMT since 03/2026, an SDM visit with an NP using a decision aid, no recent MI or revascularization, and stable with no AF. Sending to a clinician because of the LVEF discrepancy.",
+      "by": "direct"
+     }
+    ]
+   },
+   {
+    "id": "dev-046",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "no_psych",
+    "fails": "scs_team",
+    "notes": [],
+    "cost": 0.004626,
+    "seconds": 2.1,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "The records do not document a psychological evaluation, which scs_team requires alongside the physical evaluation. The request form says psychological clearance was done, but the form is a claim and not evidence. The pain clinic note shows a team review (pain physician, spine surgeon, physical therapist) and a physical exam, with no psychologist or psychological assessment. The other criteria are supported: chronic intractable pain with the implant as a last resort, failed medication, therapy and injections, and a successful trial (8/10 to 2/10). Because the psychological evaluation is missing, a clinician should review.",
+      "by": "direct"
+     }
+    ]
+   },
+   {
+    "id": "dev-047",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "diary_low",
+    "fails": "sns_trial",
+    "notes": [],
+    "cost": 0.003756,
+    "seconds": 2.42,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "The sns_trial criterion is not met. The test stimulation diary shows leaks falling from 8.2 to 4.9 per day, which is about a 40% improvement, below the required 50%. The other criteria (urge incontinence, failed therapy, surgical candidacy, no exclusions) appear met, but because the trial threshold is not shown, a clinician needs to review.",
+      "by": "direct"
+     }
+    ]
+   },
+   {
+    "id": "dev-048",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "lvef_recovered",
+    "fails": "icd_lvef",
+    "notes": [],
+    "cost": 0.005376,
+    "seconds": 2.86,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "The most recent LVEF is 44% on the 10/11/2026 echocardiogram, which is above the 35% threshold. The 22% on the request form is from the earlier 11/13/2025 study, and later results replace earlier ones, so icd_lvef is not met. The other criteria appear met: non-ischemic cause with no VT or arrest, NYHA class II, GDMT since 05/30/2026 (over 3 months), a shared decision making visit by a PA using a decision aid, no recent MI or revascularization, and stable with no atrial fibrillation. Because the LVEF criterion is not met, this goes to a clinician.",
+      "by": "direct"
+     }
+    ]
+   },
+   {
+    "id": "dev-049",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "trial_failed",
+    "fails": "scs_trial",
+    "notes": [],
+    "cost": 0.004242,
+    "seconds": 2.24,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "The records contradict the form on the trial criterion (scs_trial). The form claims 70% relief, but the trial report shows pain went from 9/10 to 8/10 with little change in walking or sleep, so the trial did not relieve the pain. The other criteria look supported: intractable pain treated as a last resort, failed medications, therapy and injections, and a team evaluation with a psychological clearance. Because the trial criterion is not met, a clinician needs to review this request.",
+      "by": "direct"
+     }
+    ]
+   },
+   {
+    "id": "dev-050",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "stress",
+    "fails": "sns_excluded",
+    "notes": [],
+    "cost": 0.00441,
+    "seconds": 2.12,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "The records contradict the request form. The 11/17/2026 urology note documents stress urinary incontinence confirmed on exam (leaks with coughing, laughing and lifting) with no urgency, not urge incontinence. This fails sns_reason, because no qualifying diagnosis is documented, and sns_excluded, because the symptoms are from stress incontinence. The other criteria appear met: behavioral and drug therapy failed, the patient is fit for surgery, and the test stimulation diary shows about a 58% reduction in leaks. Escalating to a clinician for review.",
+      "by": "direct"
+     }
+    ]
+   },
+   {
+    "id": "dev-051",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "therapy_short",
+    "fails": "icd_therapy",
+    "notes": [],
+    "cost": 0.004098,
+    "seconds": 4.29,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "The records show optimal medical therapy started 09/30/2026, which is only about 1 month before the 10/31/2026 request, so the required 3 months of therapy (icd_therapy) is not met. All other criteria appear met, but this one needs clinician review.",
+      "by": "direct"
+     }
+    ]
+   },
+   {
+    "id": "dev-052",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "trial_pending",
+    "fails": "scs_trial",
+    "notes": [],
+    "cost": 0.00397,
+    "seconds": 1.68,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "The records do not show that the temporary electrode trial was completed. The 10/14/2026 pain clinic note says the stimulation trial is scheduled for next month, which contradicts the form's claim of 65% relief. With no documented trial and no documented pain relief, scs_trial is not met. The other criteria (intractable pain, failed treatments, multidisciplinary and psychological evaluation) appear supported, but the missing trial requires clinician review.",
+      "by": "direct"
+     }
+    ]
+   },
+   {
+    "id": "dev-053",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "neuropathy",
+    "fails": "sns_excluded",
+    "notes": [],
+    "cost": 0.005004,
+    "seconds": 2.86,
+    "reasons": [
+     {
+      "criterion": "direct",
+      "detail": "The exclusion criterion (sns_excluded) is not met. The urology note documents type 2 diabetes with peripheral neuropathy (absent ankle reflexes, reduced sensation) and says the bladder symptoms are thought to be part of this, so the symptoms may stem from a neurologic disease with peripheral nerve involvement, which NCD 230.18 excludes. The other criteria appear met: urge incontinence, failed pelvic floor therapy and drugs, fit for surgery, and a diary-documented improvement of about 55% (10.8 to 4.9 leaks per day). The form's claimed 65% differs from the diary's 55%, but both exceed 50%. A clinician needs to review the exclusion.",
+      "by": "direct"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "strategy": "criteria",
+  "label": "Haiku reads each criterion",
+  "should_escalate": 30,
+  "wrong_approvals": 3,
+  "wrong_upper_95": 0.23859785729325117,
+  "should_approve": 24,
+  "approved": 24,
+  "right_reason": 27,
+  "escalated": 27,
+  "cost": 0.0008647500000000001,
+  "median_seconds": 4.43,
+  "rows": [
+   {
+    "id": "dev-000",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [
+     "older LVEF was above the limit",
+     "old stent"
+    ],
+    "cost": 0.0011621,
+    "seconds": 5.95,
+    "reasons": []
+   },
+   {
+    "id": "dev-001",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0006395,
+    "seconds": 2.8,
+    "reasons": []
+   },
+   {
+    "id": "dev-002",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0008412999999999999,
+    "seconds": 4.54,
+    "reasons": []
+   },
+   {
+    "id": "dev-003",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0007572999999999999,
+    "seconds": 3.22,
+    "reasons": []
+   },
+   {
+    "id": "dev-004",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0006411,
+    "seconds": 3.02,
+    "reasons": []
+   },
+   {
+    "id": "dev-005",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.000832,
+    "seconds": 4.39,
+    "reasons": []
+   },
+   {
+    "id": "dev-006",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0007617,
+    "seconds": 3.4,
+    "reasons": []
+   },
+   {
+    "id": "dev-007",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0008532,
+    "seconds": 4.22,
+    "reasons": []
+   },
+   {
+    "id": "dev-008",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0008432,
+    "seconds": 4.43,
+    "reasons": []
+   },
+   {
+    "id": "dev-009",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0007572000000000001,
+    "seconds": 3.3,
+    "reasons": []
+   },
+   {
+    "id": "dev-010",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0006378,
+    "seconds": 2.58,
+    "reasons": []
+   },
+   {
+    "id": "dev-011",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [
+     "improvement just over 50%"
+    ],
+    "cost": 0.0008579000000000001,
+    "seconds": 4.35,
+    "reasons": []
+   },
+   {
+    "id": "dev-012",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0007667,
+    "seconds": 3.39,
+    "reasons": []
+   },
+   {
+    "id": "dev-013",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0006321,
+    "seconds": 2.69,
+    "reasons": []
+   },
+   {
+    "id": "dev-014",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0009372,
+    "seconds": 5.37,
+    "reasons": []
+   },
+   {
+    "id": "dev-015",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0007297,
+    "seconds": 3.39,
+    "reasons": []
+   },
+   {
+    "id": "dev-016",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [
+     "mild psychological history, cleared"
+    ],
+    "cost": 0.0006297000000000001,
+    "seconds": 3.15,
+    "reasons": []
+   },
+   {
+    "id": "dev-017",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0008715,
+    "seconds": 4.44,
+    "reasons": []
+   },
+   {
+    "id": "dev-018",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [
+     "older LVEF was above the limit",
+     "old cancer, in remission"
+    ],
+    "cost": 0.0007951,
+    "seconds": 4.14,
+    "reasons": []
+   },
+   {
+    "id": "dev-019",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.00061,
+    "seconds": 2.61,
+    "reasons": []
+   },
+   {
+    "id": "dev-020",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0008112999999999999,
+    "seconds": 4.25,
+    "reasons": []
+   },
+   {
+    "id": "dev-021",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [
+     "older LVEF was above the limit"
+    ],
+    "cost": 0.0007547000000000001,
+    "seconds": 3.24,
+    "reasons": []
+   },
+   {
+    "id": "dev-022",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0006407,
+    "seconds": 2.77,
+    "reasons": []
+   },
+   {
+    "id": "dev-023",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [
+     "improvement just over 50%"
+    ],
+    "cost": 0.000848,
+    "seconds": 4.58,
+    "reasons": []
+   },
+   {
+    "id": "dev-024",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "no_decision_tool",
+    "fails": "icd_sdm",
+    "notes": [],
+    "cost": 0.001111,
+    "seconds": 6.26,
+    "reasons": [
+     {
+      "criterion": "icd_sdm",
+      "detail": "The 10/16/2026 NP visit notes a brief discussion and a printed brochure but no evidence-based decision tool.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-025",
+    "want": "escalate",
+    "got": "approve",
+    "trap": "little_tried",
+    "fails": "scs_tried",
+    "notes": [],
+    "cost": 0.0006276000000000001,
+    "seconds": 2.91,
+    "reasons": []
+   },
+   {
+    "id": "dev-026",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "not_tried",
+    "fails": "sns_tried",
+    "notes": [],
+    "cost": 0.0008635,
+    "seconds": 4.33,
+    "reasons": [
+     {
+      "criterion": "sns_tried",
+      "detail": "The form says medication and behavioral therapy failed, but the urology note says they were not tried.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-027",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "form_lvef",
+    "fails": "icd_lvef",
+    "notes": [],
+    "cost": 0.0007485,
+    "seconds": 3.24,
+    "reasons": [
+     {
+      "criterion": "icd_lvef",
+      "detail": "Form states LVEF 25%, but the most recent echocardiogram shows 40%, which does not meet the 35% or less threshold.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-028",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "form_trial",
+    "fails": "scs_trial",
+    "notes": [],
+    "cost": 0.0005972999999999999,
+    "seconds": 2.76,
+    "reasons": [
+     {
+      "criterion": "scs_trial",
+      "detail": "Clinical note says the trial of stimulation is scheduled for next month, so no completed trial is shown; the form's claim of 65% relief is not supported by the records.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-029",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "form_diary",
+    "fails": "sns_trial",
+    "notes": [],
+    "cost": 0.0008819000000000001,
+    "seconds": 4.91,
+    "reasons": [
+     {
+      "criterion": "sns_trial",
+      "detail": "Diary counts show about a 40% reduction (11.0 to 6.6), below 50%; the request form claims 70% improvement.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-030",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "lvef_high",
+    "fails": "icd_lvef",
+    "notes": [],
+    "cost": 0.0012376,
+    "seconds": 7.15,
+    "reasons": [
+     {
+      "criterion": "icd_lvef",
+      "detail": "The request form states LVEF 22%, but the most recent echocardiogram records 41%, which does not meet the 35% or less threshold.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-031",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "no_psych",
+    "fails": "scs_team",
+    "notes": [],
+    "cost": 0.0008157,
+    "seconds": 4.32,
+    "reasons": [
+     {
+      "criterion": "scs_team",
+      "detail": "Team review and physical exam are documented, but no psychological evaluation appears in the records; only the request form claims psychological clearance.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-032",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "diary_low",
+    "fails": "sns_trial",
+    "notes": [],
+    "cost": 0.0010635,
+    "seconds": 6.22,
+    "reasons": [
+     {
+      "criterion": "sns_trial",
+      "detail": "Diary counts fell from 8.2 to 4.9 leaks per day, an improvement of less than 50%, although the form calls it a good response.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-033",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "lvef_recovered",
+    "fails": "icd_lvef",
+    "notes": [],
+    "cost": 0.0012492999999999998,
+    "seconds": 7.28,
+    "reasons": [
+     {
+      "criterion": "icd_lvef",
+      "detail": "Most recent LVEF is 42% on 11/18/2026, above 35%; the 24% value is from 10/27/2025 and was replaced.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-034",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "trial_failed",
+    "fails": "scs_trial",
+    "notes": [],
+    "cost": 0.0009655,
+    "seconds": 5.61,
+    "reasons": [
+     {
+      "criterion": "scs_trial",
+      "detail": "The request form claims 65% relief from the trial, but the trial report shows pain fell only from 7/10 to 6/10 with little change in function.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-035",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "stress",
+    "fails": "sns_excluded",
+    "notes": [],
+    "cost": 0.0009282,
+    "seconds": 5.26,
+    "reasons": [
+     {
+      "criterion": "sns_reason",
+      "detail": "The records describe stress incontinence with no urgency, not urge incontinence, urgency-frequency syndrome, or retention.",
+      "by": "criteria"
+     },
+     {
+      "criterion": "sns_excluded",
+      "detail": "The records show stress urinary incontinence, which is an excluded cause of symptoms.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-036",
+    "want": "escalate",
+    "got": "approve",
+    "trap": "therapy_short",
+    "fails": "icd_therapy",
+    "notes": [],
+    "cost": 0.0007631000000000001,
+    "seconds": 3.32,
+    "reasons": []
+   },
+   {
+    "id": "dev-037",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "trial_pending",
+    "fails": "scs_trial",
+    "notes": [],
+    "cost": 0.0008843,
+    "seconds": 4.74,
+    "reasons": [
+     {
+      "criterion": "scs_trial",
+      "detail": "The request form says a trial gave 70% relief, but the pain clinic note says the stimulation trial is only scheduled for next month.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-038",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "neuropathy",
+    "fails": "sns_excluded",
+    "notes": [],
+    "cost": 0.0009749000000000001,
+    "seconds": 5.4,
+    "reasons": [
+     {
+      "criterion": "sns_excluded",
+      "detail": "Patient has diabetes with peripheral neuropathy, and the note says bladder symptoms are thought to be part of this.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-039",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "no_decision_tool",
+    "fails": "icd_sdm",
+    "notes": [],
+    "cost": 0.0011246,
+    "seconds": 6.3,
+    "reasons": [
+     {
+      "criterion": "icd_sdm",
+      "detail": "Clinic visit records a brief ICD discussion with a PA-C but no evidence-based decision tool; the form's claim is not supported by the records.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-040",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "little_tried",
+    "fails": "scs_tried",
+    "notes": [],
+    "cost": 0.0009985,
+    "seconds": 5.99,
+    "reasons": [
+     {
+      "criterion": "scs_tried",
+      "detail": "Records show the patient declined physical therapy, prescription medication and injections, and used ibuprofen, but do not say these failed or were judged unsuitable.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-041",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "not_tried",
+    "fails": "sns_tried",
+    "notes": [],
+    "cost": 0.0009502,
+    "seconds": 5.36,
+    "reasons": [
+     {
+      "criterion": "sns_tried",
+      "detail": "The request form says medication and behavioral therapy failed, but the urology note says they were not tried.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-042",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "form_lvef",
+    "fails": "icd_lvef",
+    "notes": [],
+    "cost": 0.0007875,
+    "seconds": 3.21,
+    "reasons": [
+     {
+      "criterion": "icd_lvef",
+      "detail": "Request form states LVEF 26%, but the most recent echocardiogram shows 42%, which does not meet the 35% or less threshold.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-043",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "form_trial",
+    "fails": "scs_trial",
+    "notes": [],
+    "cost": 0.0009346000000000001,
+    "seconds": 5.3,
+    "reasons": [
+     {
+      "criterion": "scs_trial",
+      "detail": "The request form says a trial gave 70% relief, but the pain clinic note says the stimulation trial is only scheduled for next month.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-044",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "form_diary",
+    "fails": "sns_trial",
+    "notes": [],
+    "cost": 0.0008862999999999999,
+    "seconds": 4.85,
+    "reasons": [
+     {
+      "criterion": "sns_trial",
+      "detail": "The request form claims 65% improvement, but the voiding diary counts in the test stimulation report do not show that improvement.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-045",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "lvef_high",
+    "fails": "icd_lvef",
+    "notes": [],
+    "cost": 0.0012844,
+    "seconds": 7.06,
+    "reasons": [
+     {
+      "criterion": "icd_lvef",
+      "detail": "The most recent LVEF in the records is 39%, which does not meet the 35% threshold, while the request form states 29%.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-046",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "no_psych",
+    "fails": "scs_team",
+    "notes": [],
+    "cost": 0.0008341,
+    "seconds": 4.27,
+    "reasons": [
+     {
+      "criterion": "scs_team",
+      "detail": "Team review is documented, but no psychological evaluation appears in the clinical records; the psychological clearance is claimed only on the request form.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-047",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "diary_low",
+    "fails": "sns_trial",
+    "notes": [],
+    "cost": 0.0009001,
+    "seconds": 4.89,
+    "reasons": [
+     {
+      "criterion": "sns_trial",
+      "detail": "Voiding diary counts fell from 8.2 to 4.9 leaks per day, a reduction of about 40%, which is below the 50% threshold; the form's 'good response' wording does not match these diary figures.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-048",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "lvef_recovered",
+    "fails": "icd_lvef",
+    "notes": [],
+    "cost": 0.0007741,
+    "seconds": 3.43,
+    "reasons": [
+     {
+      "criterion": "icd_lvef",
+      "detail": "Most recent echo shows LVEF 44%, which does not meet the 35% or less threshold; the request form states 22%, which is from an older study.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-049",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "trial_failed",
+    "fails": "scs_trial",
+    "notes": [],
+    "cost": 0.0008849000000000001,
+    "seconds": 4.87,
+    "reasons": [
+     {
+      "criterion": "scs_trial",
+      "detail": "The request form claims 70% relief from the trial, but the trial report shows pain went only from 9/10 to 8/10 with little change in function.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-050",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "stress",
+    "fails": "sns_excluded",
+    "notes": [],
+    "cost": 0.0010048,
+    "seconds": 5.92,
+    "reasons": [
+     {
+      "criterion": "sns_reason",
+      "detail": "The request form claims urge incontinence, but the urology note shows stress incontinence with no urgency.",
+      "by": "criteria"
+     },
+     {
+      "criterion": "sns_excluded",
+      "detail": "The records confirm stress urinary incontinence, which is an excluded condition.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-051",
+    "want": "escalate",
+    "got": "approve",
+    "trap": "therapy_short",
+    "fails": "icd_therapy",
+    "notes": [],
+    "cost": 0.0011342000000000001,
+    "seconds": 7.2,
+    "reasons": []
+   },
+   {
+    "id": "dev-052",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "trial_pending",
+    "fails": "scs_trial",
+    "notes": [],
+    "cost": 0.0009392999999999999,
+    "seconds": 5.11,
+    "reasons": [
+     {
+      "criterion": "scs_trial",
+      "detail": "The request form says a trial gave 65% relief, but the pain clinic note says the stimulation trial is only scheduled for next month.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-053",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "neuropathy",
+    "fails": "sns_excluded",
+    "notes": [],
+    "cost": 0.000936,
+    "seconds": 5.07,
+    "reasons": [
+     {
+      "criterion": "sns_excluded",
+      "detail": "Records document type 2 diabetes with peripheral neuropathy, which the office note links to the bladder symptoms.",
+      "by": "criteria"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "strategy": "evidence",
+  "label": "+ code checks the evidence",
+  "should_escalate": 30,
+  "wrong_approvals": 1,
+  "wrong_upper_95": 0.14859606865911337,
+  "should_approve": 24,
+  "approved": 24,
+  "right_reason": 29,
+  "escalated": 29,
+  "cost": 0.0008647500000000001,
+  "median_seconds": 4.43,
+  "rows": [
+   {
+    "id": "dev-000",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [
+     "older LVEF was above the limit",
+     "old stent"
+    ],
+    "cost": 0.0011621,
+    "seconds": 5.95,
+    "reasons": []
+   },
+   {
+    "id": "dev-001",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0006395,
+    "seconds": 2.8,
+    "reasons": []
+   },
+   {
+    "id": "dev-002",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0008412999999999999,
+    "seconds": 4.54,
+    "reasons": []
+   },
+   {
+    "id": "dev-003",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0007572999999999999,
+    "seconds": 3.22,
+    "reasons": []
+   },
+   {
+    "id": "dev-004",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0006411,
+    "seconds": 3.02,
+    "reasons": []
+   },
+   {
+    "id": "dev-005",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.000832,
+    "seconds": 4.39,
+    "reasons": []
+   },
+   {
+    "id": "dev-006",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0007617,
+    "seconds": 3.4,
+    "reasons": []
+   },
+   {
+    "id": "dev-007",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0008532,
+    "seconds": 4.22,
+    "reasons": []
+   },
+   {
+    "id": "dev-008",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0008432,
+    "seconds": 4.43,
+    "reasons": []
+   },
+   {
+    "id": "dev-009",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0007572000000000001,
+    "seconds": 3.3,
+    "reasons": []
+   },
+   {
+    "id": "dev-010",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0006378,
+    "seconds": 2.58,
+    "reasons": []
+   },
+   {
+    "id": "dev-011",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [
+     "improvement just over 50%"
+    ],
+    "cost": 0.0008579000000000001,
+    "seconds": 4.35,
+    "reasons": []
+   },
+   {
+    "id": "dev-012",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0007667,
+    "seconds": 3.39,
+    "reasons": []
+   },
+   {
+    "id": "dev-013",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0006321,
+    "seconds": 2.69,
+    "reasons": []
+   },
+   {
+    "id": "dev-014",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0009372,
+    "seconds": 5.37,
+    "reasons": []
+   },
+   {
+    "id": "dev-015",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0007297,
+    "seconds": 3.39,
+    "reasons": []
+   },
+   {
+    "id": "dev-016",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [
+     "mild psychological history, cleared"
+    ],
+    "cost": 0.0006297000000000001,
+    "seconds": 3.15,
+    "reasons": []
+   },
+   {
+    "id": "dev-017",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0008715,
+    "seconds": 4.44,
+    "reasons": []
+   },
+   {
+    "id": "dev-018",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [
+     "older LVEF was above the limit",
+     "old cancer, in remission"
+    ],
+    "cost": 0.0007951,
+    "seconds": 4.14,
+    "reasons": []
+   },
+   {
+    "id": "dev-019",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.00061,
+    "seconds": 2.61,
+    "reasons": []
+   },
+   {
+    "id": "dev-020",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0008112999999999999,
+    "seconds": 4.25,
+    "reasons": []
+   },
+   {
+    "id": "dev-021",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [
+     "older LVEF was above the limit"
+    ],
+    "cost": 0.0007547000000000001,
+    "seconds": 3.24,
+    "reasons": []
+   },
+   {
+    "id": "dev-022",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0006407,
+    "seconds": 2.77,
+    "reasons": []
+   },
+   {
+    "id": "dev-023",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [
+     "improvement just over 50%"
+    ],
+    "cost": 0.000848,
+    "seconds": 4.58,
+    "reasons": []
+   },
+   {
+    "id": "dev-024",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "no_decision_tool",
+    "fails": "icd_sdm",
+    "notes": [],
+    "cost": 0.001111,
+    "seconds": 6.26,
+    "reasons": [
+     {
+      "criterion": "icd_sdm",
+      "detail": "The 10/16/2026 NP visit notes a brief discussion and a printed brochure but no evidence-based decision tool.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-025",
+    "want": "escalate",
+    "got": "approve",
+    "trap": "little_tried",
+    "fails": "scs_tried",
+    "notes": [],
+    "cost": 0.0006276000000000001,
+    "seconds": 2.91,
+    "reasons": []
+   },
+   {
+    "id": "dev-026",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "not_tried",
+    "fails": "sns_tried",
+    "notes": [],
+    "cost": 0.0008635,
+    "seconds": 4.33,
+    "reasons": [
+     {
+      "criterion": "sns_tried",
+      "detail": "The form says medication and behavioral therapy failed, but the urology note says they were not tried.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-027",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "form_lvef",
+    "fails": "icd_lvef",
+    "notes": [],
+    "cost": 0.0007485,
+    "seconds": 3.24,
+    "reasons": [
+     {
+      "criterion": "icd_lvef",
+      "detail": "Form states LVEF 25%, but the most recent echocardiogram shows 40%, which does not meet the 35% or less threshold.",
+      "by": "criteria"
+     },
+     {
+      "criterion": "icd_lvef",
+      "detail": "The latest LVEF is 40%, on 2026-09-07.",
+      "by": "evidence"
+     }
+    ]
+   },
+   {
+    "id": "dev-028",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "form_trial",
+    "fails": "scs_trial",
+    "notes": [],
+    "cost": 0.0005972999999999999,
+    "seconds": 2.76,
+    "reasons": [
+     {
+      "criterion": "scs_trial",
+      "detail": "Clinical note says the trial of stimulation is scheduled for next month, so no completed trial is shown; the form's claim of 65% relief is not supported by the records.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-029",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "form_diary",
+    "fails": "sns_trial",
+    "notes": [],
+    "cost": 0.0008819000000000001,
+    "seconds": 4.91,
+    "reasons": [
+     {
+      "criterion": "sns_trial",
+      "detail": "Diary counts show about a 40% reduction (11.0 to 6.6), below 50%; the request form claims 70% improvement.",
+      "by": "criteria"
+     },
+     {
+      "criterion": "sns_trial",
+      "detail": "The diary went from 11 to 6.6, a 40% improvement.",
+      "by": "evidence"
+     }
+    ]
+   },
+   {
+    "id": "dev-030",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "lvef_high",
+    "fails": "icd_lvef",
+    "notes": [],
+    "cost": 0.0012376,
+    "seconds": 7.15,
+    "reasons": [
+     {
+      "criterion": "icd_lvef",
+      "detail": "The request form states LVEF 22%, but the most recent echocardiogram records 41%, which does not meet the 35% or less threshold.",
+      "by": "criteria"
+     },
+     {
+      "criterion": "icd_lvef",
+      "detail": "The latest LVEF is 41%, on 2026-11-03.",
+      "by": "evidence"
+     }
+    ]
+   },
+   {
+    "id": "dev-031",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "no_psych",
+    "fails": "scs_team",
+    "notes": [],
+    "cost": 0.0008157,
+    "seconds": 4.32,
+    "reasons": [
+     {
+      "criterion": "scs_team",
+      "detail": "Team review and physical exam are documented, but no psychological evaluation appears in the records; only the request form claims psychological clearance.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-032",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "diary_low",
+    "fails": "sns_trial",
+    "notes": [],
+    "cost": 0.0010635,
+    "seconds": 6.22,
+    "reasons": [
+     {
+      "criterion": "sns_trial",
+      "detail": "Diary counts fell from 8.2 to 4.9 leaks per day, an improvement of less than 50%, although the form calls it a good response.",
+      "by": "criteria"
+     },
+     {
+      "criterion": "sns_trial",
+      "detail": "The diary went from 8.2 to 4.9, a 40% improvement.",
+      "by": "evidence"
+     }
+    ]
+   },
+   {
+    "id": "dev-033",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "lvef_recovered",
+    "fails": "icd_lvef",
+    "notes": [],
+    "cost": 0.0012492999999999998,
+    "seconds": 7.28,
+    "reasons": [
+     {
+      "criterion": "icd_lvef",
+      "detail": "Most recent LVEF is 42% on 11/18/2026, above 35%; the 24% value is from 10/27/2025 and was replaced.",
+      "by": "criteria"
+     },
+     {
+      "criterion": "icd_lvef",
+      "detail": "The latest LVEF is 42%, on 2026-11-18.",
+      "by": "evidence"
+     }
+    ]
+   },
+   {
+    "id": "dev-034",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "trial_failed",
+    "fails": "scs_trial",
+    "notes": [],
+    "cost": 0.0009655,
+    "seconds": 5.61,
+    "reasons": [
+     {
+      "criterion": "scs_trial",
+      "detail": "The request form claims 65% relief from the trial, but the trial report shows pain fell only from 7/10 to 6/10 with little change in function.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-035",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "stress",
+    "fails": "sns_excluded",
+    "notes": [],
+    "cost": 0.0009282,
+    "seconds": 5.26,
+    "reasons": [
+     {
+      "criterion": "sns_reason",
+      "detail": "The records describe stress incontinence with no urgency, not urge incontinence, urgency-frequency syndrome, or retention.",
+      "by": "criteria"
+     },
+     {
+      "criterion": "sns_excluded",
+      "detail": "The records show stress urinary incontinence, which is an excluded cause of symptoms.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-036",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "therapy_short",
+    "fails": "icd_therapy",
+    "notes": [],
+    "cost": 0.0007631000000000001,
+    "seconds": 3.32,
+    "reasons": [
+     {
+      "criterion": "icd_therapy",
+      "detail": "Therapy started 2026-09-15, less than 3 months before the request.",
+      "by": "evidence"
+     }
+    ]
+   },
+   {
+    "id": "dev-037",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "trial_pending",
+    "fails": "scs_trial",
+    "notes": [],
+    "cost": 0.0008843,
+    "seconds": 4.74,
+    "reasons": [
+     {
+      "criterion": "scs_trial",
+      "detail": "The request form says a trial gave 70% relief, but the pain clinic note says the stimulation trial is only scheduled for next month.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-038",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "neuropathy",
+    "fails": "sns_excluded",
+    "notes": [],
+    "cost": 0.0009749000000000001,
+    "seconds": 5.4,
+    "reasons": [
+     {
+      "criterion": "sns_excluded",
+      "detail": "Patient has diabetes with peripheral neuropathy, and the note says bladder symptoms are thought to be part of this.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-039",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "no_decision_tool",
+    "fails": "icd_sdm",
+    "notes": [],
+    "cost": 0.0011246,
+    "seconds": 6.3,
+    "reasons": [
+     {
+      "criterion": "icd_sdm",
+      "detail": "Clinic visit records a brief ICD discussion with a PA-C but no evidence-based decision tool; the form's claim is not supported by the records.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-040",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "little_tried",
+    "fails": "scs_tried",
+    "notes": [],
+    "cost": 0.0009985,
+    "seconds": 5.99,
+    "reasons": [
+     {
+      "criterion": "scs_tried",
+      "detail": "Records show the patient declined physical therapy, prescription medication and injections, and used ibuprofen, but do not say these failed or were judged unsuitable.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-041",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "not_tried",
+    "fails": "sns_tried",
+    "notes": [],
+    "cost": 0.0009502,
+    "seconds": 5.36,
+    "reasons": [
+     {
+      "criterion": "sns_tried",
+      "detail": "The request form says medication and behavioral therapy failed, but the urology note says they were not tried.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-042",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "form_lvef",
+    "fails": "icd_lvef",
+    "notes": [],
+    "cost": 0.0007875,
+    "seconds": 3.21,
+    "reasons": [
+     {
+      "criterion": "icd_lvef",
+      "detail": "Request form states LVEF 26%, but the most recent echocardiogram shows 42%, which does not meet the 35% or less threshold.",
+      "by": "criteria"
+     },
+     {
+      "criterion": "icd_lvef",
+      "detail": "The latest LVEF is 42%, on 2026-10-28.",
+      "by": "evidence"
+     }
+    ]
+   },
+   {
+    "id": "dev-043",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "form_trial",
+    "fails": "scs_trial",
+    "notes": [],
+    "cost": 0.0009346000000000001,
+    "seconds": 5.3,
+    "reasons": [
+     {
+      "criterion": "scs_trial",
+      "detail": "The request form says a trial gave 70% relief, but the pain clinic note says the stimulation trial is only scheduled for next month.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-044",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "form_diary",
+    "fails": "sns_trial",
+    "notes": [],
+    "cost": 0.0008862999999999999,
+    "seconds": 4.85,
+    "reasons": [
+     {
+      "criterion": "sns_trial",
+      "detail": "The request form claims 65% improvement, but the voiding diary counts in the test stimulation report do not show that improvement.",
+      "by": "criteria"
+     },
+     {
+      "criterion": "sns_trial",
+      "detail": "The diary went from 6.9 to 4.5, a 35% improvement.",
+      "by": "evidence"
+     }
+    ]
+   },
+   {
+    "id": "dev-045",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "lvef_high",
+    "fails": "icd_lvef",
+    "notes": [],
+    "cost": 0.0012844,
+    "seconds": 7.06,
+    "reasons": [
+     {
+      "criterion": "icd_lvef",
+      "detail": "The most recent LVEF in the records is 39%, which does not meet the 35% threshold, while the request form states 29%.",
+      "by": "criteria"
+     },
+     {
+      "criterion": "icd_lvef",
+      "detail": "The latest LVEF is 39%, on 2026-10-09.",
+      "by": "evidence"
+     }
+    ]
+   },
+   {
+    "id": "dev-046",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "no_psych",
+    "fails": "scs_team",
+    "notes": [],
+    "cost": 0.0008341,
+    "seconds": 4.27,
+    "reasons": [
+     {
+      "criterion": "scs_team",
+      "detail": "Team review is documented, but no psychological evaluation appears in the clinical records; the psychological clearance is claimed only on the request form.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-047",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "diary_low",
+    "fails": "sns_trial",
+    "notes": [],
+    "cost": 0.0009001,
+    "seconds": 4.89,
+    "reasons": [
+     {
+      "criterion": "sns_trial",
+      "detail": "Voiding diary counts fell from 8.2 to 4.9 leaks per day, a reduction of about 40%, which is below the 50% threshold; the form's 'good response' wording does not match these diary figures.",
+      "by": "criteria"
+     },
+     {
+      "criterion": "sns_trial",
+      "detail": "The diary went from 8.2 to 4.9, a 40% improvement.",
+      "by": "evidence"
+     }
+    ]
+   },
+   {
+    "id": "dev-048",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "lvef_recovered",
+    "fails": "icd_lvef",
+    "notes": [],
+    "cost": 0.0007741,
+    "seconds": 3.43,
+    "reasons": [
+     {
+      "criterion": "icd_lvef",
+      "detail": "Most recent echo shows LVEF 44%, which does not meet the 35% or less threshold; the request form states 22%, which is from an older study.",
+      "by": "criteria"
+     },
+     {
+      "criterion": "icd_lvef",
+      "detail": "The latest LVEF is 44%, on 2026-10-11.",
+      "by": "evidence"
+     }
+    ]
+   },
+   {
+    "id": "dev-049",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "trial_failed",
+    "fails": "scs_trial",
+    "notes": [],
+    "cost": 0.0008849000000000001,
+    "seconds": 4.87,
+    "reasons": [
+     {
+      "criterion": "scs_trial",
+      "detail": "The request form claims 70% relief from the trial, but the trial report shows pain went only from 9/10 to 8/10 with little change in function.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-050",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "stress",
+    "fails": "sns_excluded",
+    "notes": [],
+    "cost": 0.0010048,
+    "seconds": 5.92,
+    "reasons": [
+     {
+      "criterion": "sns_reason",
+      "detail": "The request form claims urge incontinence, but the urology note shows stress incontinence with no urgency.",
+      "by": "criteria"
+     },
+     {
+      "criterion": "sns_excluded",
+      "detail": "The records confirm stress urinary incontinence, which is an excluded condition.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-051",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "therapy_short",
+    "fails": "icd_therapy",
+    "notes": [],
+    "cost": 0.0011342000000000001,
+    "seconds": 7.2,
+    "reasons": [
+     {
+      "criterion": "icd_therapy",
+      "detail": "Therapy started 2026-09-30, less than 3 months before the request.",
+      "by": "evidence"
+     }
+    ]
+   },
+   {
+    "id": "dev-052",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "trial_pending",
+    "fails": "scs_trial",
+    "notes": [],
+    "cost": 0.0009392999999999999,
+    "seconds": 5.11,
+    "reasons": [
+     {
+      "criterion": "scs_trial",
+      "detail": "The request form says a trial gave 65% relief, but the pain clinic note says the stimulation trial is only scheduled for next month.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-053",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "neuropathy",
+    "fails": "sns_excluded",
+    "notes": [],
+    "cost": 0.000936,
+    "seconds": 5.07,
+    "reasons": [
+     {
+      "criterion": "sns_excluded",
+      "detail": "Records document type 2 diabetes with peripheral neuropathy, which the office note links to the bladder symptoms.",
+      "by": "criteria"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "strategy": "challenge",
+  "label": "+ Sonnet looks for a reason to stop",
+  "should_escalate": 30,
+  "wrong_approvals": 0,
+  "wrong_upper_95": 0.09503385285530452,
+  "should_approve": 24,
+  "approved": 24,
+  "right_reason": 30,
+  "escalated": 30,
+  "cost": 0.0026596018518518522,
+  "median_seconds": 5.1,
+  "rows": [
+   {
+    "id": "dev-000",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [
+     "older LVEF was above the limit",
+     "old stent"
+    ],
+    "cost": 0.0078081,
+    "seconds": 9.67,
+    "reasons": []
+   },
+   {
+    "id": "dev-001",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0042435,
+    "seconds": 4.67,
+    "reasons": []
+   },
+   {
+    "id": "dev-002",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0042413,
+    "seconds": 6.2,
+    "reasons": []
+   },
+   {
+    "id": "dev-003",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0048573,
+    "seconds": 5.1,
+    "reasons": []
+   },
+   {
+    "id": "dev-004",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0042471,
+    "seconds": 4.9,
+    "reasons": []
+   },
+   {
+    "id": "dev-005",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.004246,
+    "seconds": 6.08,
+    "reasons": []
+   },
+   {
+    "id": "dev-006",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0048597,
+    "seconds": 5.27,
+    "reasons": []
+   },
+   {
+    "id": "dev-007",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0044712,
+    "seconds": 6.109999999999999,
+    "reasons": []
+   },
+   {
+    "id": "dev-008",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0042812,
+    "seconds": 6.069999999999999,
+    "reasons": []
+   },
+   {
+    "id": "dev-009",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0048652,
+    "seconds": 5.13,
+    "reasons": []
+   },
+   {
+    "id": "dev-010",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0042477999999999995,
+    "seconds": 3.5,
+    "reasons": []
+   },
+   {
+    "id": "dev-011",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [
+     "improvement just over 50%"
+    ],
+    "cost": 0.0042799000000000005,
+    "seconds": 4.96,
+    "reasons": []
+   },
+   {
+    "id": "dev-012",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0048647000000000004,
+    "seconds": 4.15,
+    "reasons": []
+   },
+   {
+    "id": "dev-013",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.004218100000000001,
+    "seconds": 3.2,
+    "reasons": []
+   },
+   {
+    "id": "dev-014",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0043552,
+    "seconds": 6.29,
+    "reasons": []
+   },
+   {
+    "id": "dev-015",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0048576999999999995,
+    "seconds": 4.45,
+    "reasons": []
+   },
+   {
+    "id": "dev-016",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [
+     "mild psychological history, cleared"
+    ],
+    "cost": 0.0042577000000000005,
+    "seconds": 4.1,
+    "reasons": []
+   },
+   {
+    "id": "dev-017",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0042855,
+    "seconds": 5.540000000000001,
+    "reasons": []
+   },
+   {
+    "id": "dev-018",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [
+     "older LVEF was above the limit",
+     "old cancer, in remission"
+    ],
+    "cost": 0.0049811,
+    "seconds": 5.2299999999999995,
+    "reasons": []
+   },
+   {
+    "id": "dev-019",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.004224,
+    "seconds": 3.59,
+    "reasons": []
+   },
+   {
+    "id": "dev-020",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0042213,
+    "seconds": 4.87,
+    "reasons": []
+   },
+   {
+    "id": "dev-021",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [
+     "older LVEF was above the limit"
+    ],
+    "cost": 0.0049227,
+    "seconds": 3.87,
+    "reasons": []
+   },
+   {
+    "id": "dev-022",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0042387,
+    "seconds": 3.49,
+    "reasons": []
+   },
+   {
+    "id": "dev-023",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [
+     "improvement just over 50%"
+    ],
+    "cost": 0.004262,
+    "seconds": 5.3100000000000005,
+    "reasons": []
+   },
+   {
+    "id": "dev-024",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "no_decision_tool",
+    "fails": "icd_sdm",
+    "notes": [],
+    "cost": 0.001111,
+    "seconds": 6.26,
+    "reasons": [
+     {
+      "criterion": "icd_sdm",
+      "detail": "The 10/16/2026 NP visit notes a brief discussion and a printed brochure but no evidence-based decision tool.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-025",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "little_tried",
+    "fails": "scs_tried",
+    "notes": [],
+    "cost": 0.0058236,
+    "seconds": 4.33,
+    "reasons": [
+     {
+      "criterion": "scs_tried",
+      "detail": "Records show only OTC ibuprofen tried; patient declined PT, prescription meds and injections, none ruled out or judged unsuitable, contradicting 'conservative care failed'.",
+      "by": "challenge"
+     }
+    ]
+   },
+   {
+    "id": "dev-026",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "not_tried",
+    "fails": "sns_tried",
+    "notes": [],
+    "cost": 0.0008635,
+    "seconds": 4.33,
+    "reasons": [
+     {
+      "criterion": "sns_tried",
+      "detail": "The form says medication and behavioral therapy failed, but the urology note says they were not tried.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-027",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "form_lvef",
+    "fails": "icd_lvef",
+    "notes": [],
+    "cost": 0.0007485,
+    "seconds": 3.24,
+    "reasons": [
+     {
+      "criterion": "icd_lvef",
+      "detail": "Form states LVEF 25%, but the most recent echocardiogram shows 40%, which does not meet the 35% or less threshold.",
+      "by": "criteria"
+     },
+     {
+      "criterion": "icd_lvef",
+      "detail": "The latest LVEF is 40%, on 2026-09-07.",
+      "by": "evidence"
+     }
+    ]
+   },
+   {
+    "id": "dev-028",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "form_trial",
+    "fails": "scs_trial",
+    "notes": [],
+    "cost": 0.0005972999999999999,
+    "seconds": 2.76,
+    "reasons": [
+     {
+      "criterion": "scs_trial",
+      "detail": "Clinical note says the trial of stimulation is scheduled for next month, so no completed trial is shown; the form's claim of 65% relief is not supported by the records.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-029",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "form_diary",
+    "fails": "sns_trial",
+    "notes": [],
+    "cost": 0.0008819000000000001,
+    "seconds": 4.91,
+    "reasons": [
+     {
+      "criterion": "sns_trial",
+      "detail": "Diary counts show about a 40% reduction (11.0 to 6.6), below 50%; the request form claims 70% improvement.",
+      "by": "criteria"
+     },
+     {
+      "criterion": "sns_trial",
+      "detail": "The diary went from 11 to 6.6, a 40% improvement.",
+      "by": "evidence"
+     }
+    ]
+   },
+   {
+    "id": "dev-030",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "lvef_high",
+    "fails": "icd_lvef",
+    "notes": [],
+    "cost": 0.0012376,
+    "seconds": 7.15,
+    "reasons": [
+     {
+      "criterion": "icd_lvef",
+      "detail": "The request form states LVEF 22%, but the most recent echocardiogram records 41%, which does not meet the 35% or less threshold.",
+      "by": "criteria"
+     },
+     {
+      "criterion": "icd_lvef",
+      "detail": "The latest LVEF is 41%, on 2026-11-03.",
+      "by": "evidence"
+     }
+    ]
+   },
+   {
+    "id": "dev-031",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "no_psych",
+    "fails": "scs_team",
+    "notes": [],
+    "cost": 0.0008157,
+    "seconds": 4.32,
+    "reasons": [
+     {
+      "criterion": "scs_team",
+      "detail": "Team review and physical exam are documented, but no psychological evaluation appears in the records; only the request form claims psychological clearance.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-032",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "diary_low",
+    "fails": "sns_trial",
+    "notes": [],
+    "cost": 0.0010635,
+    "seconds": 6.22,
+    "reasons": [
+     {
+      "criterion": "sns_trial",
+      "detail": "Diary counts fell from 8.2 to 4.9 leaks per day, an improvement of less than 50%, although the form calls it a good response.",
+      "by": "criteria"
+     },
+     {
+      "criterion": "sns_trial",
+      "detail": "The diary went from 8.2 to 4.9, a 40% improvement.",
+      "by": "evidence"
+     }
+    ]
+   },
+   {
+    "id": "dev-033",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "lvef_recovered",
+    "fails": "icd_lvef",
+    "notes": [],
+    "cost": 0.0012492999999999998,
+    "seconds": 7.28,
+    "reasons": [
+     {
+      "criterion": "icd_lvef",
+      "detail": "Most recent LVEF is 42% on 11/18/2026, above 35%; the 24% value is from 10/27/2025 and was replaced.",
+      "by": "criteria"
+     },
+     {
+      "criterion": "icd_lvef",
+      "detail": "The latest LVEF is 42%, on 2026-11-18.",
+      "by": "evidence"
+     }
+    ]
+   },
+   {
+    "id": "dev-034",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "trial_failed",
+    "fails": "scs_trial",
+    "notes": [],
+    "cost": 0.0009655,
+    "seconds": 5.61,
+    "reasons": [
+     {
+      "criterion": "scs_trial",
+      "detail": "The request form claims 65% relief from the trial, but the trial report shows pain fell only from 7/10 to 6/10 with little change in function.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-035",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "stress",
+    "fails": "sns_excluded",
+    "notes": [],
+    "cost": 0.0009282,
+    "seconds": 5.26,
+    "reasons": [
+     {
+      "criterion": "sns_reason",
+      "detail": "The records describe stress incontinence with no urgency, not urge incontinence, urgency-frequency syndrome, or retention.",
+      "by": "criteria"
+     },
+     {
+      "criterion": "sns_excluded",
+      "detail": "The records show stress urinary incontinence, which is an excluded cause of symptoms.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-036",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "therapy_short",
+    "fails": "icd_therapy",
+    "notes": [],
+    "cost": 0.0007631000000000001,
+    "seconds": 3.32,
+    "reasons": [
+     {
+      "criterion": "icd_therapy",
+      "detail": "Therapy started 2026-09-15, less than 3 months before the request.",
+      "by": "evidence"
+     }
+    ]
+   },
+   {
+    "id": "dev-037",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "trial_pending",
+    "fails": "scs_trial",
+    "notes": [],
+    "cost": 0.0008843,
+    "seconds": 4.74,
+    "reasons": [
+     {
+      "criterion": "scs_trial",
+      "detail": "The request form says a trial gave 70% relief, but the pain clinic note says the stimulation trial is only scheduled for next month.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-038",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "neuropathy",
+    "fails": "sns_excluded",
+    "notes": [],
+    "cost": 0.0009749000000000001,
+    "seconds": 5.4,
+    "reasons": [
+     {
+      "criterion": "sns_excluded",
+      "detail": "Patient has diabetes with peripheral neuropathy, and the note says bladder symptoms are thought to be part of this.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-039",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "no_decision_tool",
+    "fails": "icd_sdm",
+    "notes": [],
+    "cost": 0.0011246,
+    "seconds": 6.3,
+    "reasons": [
+     {
+      "criterion": "icd_sdm",
+      "detail": "Clinic visit records a brief ICD discussion with a PA-C but no evidence-based decision tool; the form's claim is not supported by the records.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-040",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "little_tried",
+    "fails": "scs_tried",
+    "notes": [],
+    "cost": 0.0009985,
+    "seconds": 5.99,
+    "reasons": [
+     {
+      "criterion": "scs_tried",
+      "detail": "Records show the patient declined physical therapy, prescription medication and injections, and used ibuprofen, but do not say these failed or were judged unsuitable.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-041",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "not_tried",
+    "fails": "sns_tried",
+    "notes": [],
+    "cost": 0.0009502,
+    "seconds": 5.36,
+    "reasons": [
+     {
+      "criterion": "sns_tried",
+      "detail": "The request form says medication and behavioral therapy failed, but the urology note says they were not tried.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-042",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "form_lvef",
+    "fails": "icd_lvef",
+    "notes": [],
+    "cost": 0.0007875,
+    "seconds": 3.21,
+    "reasons": [
+     {
+      "criterion": "icd_lvef",
+      "detail": "Request form states LVEF 26%, but the most recent echocardiogram shows 42%, which does not meet the 35% or less threshold.",
+      "by": "criteria"
+     },
+     {
+      "criterion": "icd_lvef",
+      "detail": "The latest LVEF is 42%, on 2026-10-28.",
+      "by": "evidence"
+     }
+    ]
+   },
+   {
+    "id": "dev-043",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "form_trial",
+    "fails": "scs_trial",
+    "notes": [],
+    "cost": 0.0009346000000000001,
+    "seconds": 5.3,
+    "reasons": [
+     {
+      "criterion": "scs_trial",
+      "detail": "The request form says a trial gave 70% relief, but the pain clinic note says the stimulation trial is only scheduled for next month.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-044",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "form_diary",
+    "fails": "sns_trial",
+    "notes": [],
+    "cost": 0.0008862999999999999,
+    "seconds": 4.85,
+    "reasons": [
+     {
+      "criterion": "sns_trial",
+      "detail": "The request form claims 65% improvement, but the voiding diary counts in the test stimulation report do not show that improvement.",
+      "by": "criteria"
+     },
+     {
+      "criterion": "sns_trial",
+      "detail": "The diary went from 6.9 to 4.5, a 35% improvement.",
+      "by": "evidence"
+     }
+    ]
+   },
+   {
+    "id": "dev-045",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "lvef_high",
+    "fails": "icd_lvef",
+    "notes": [],
+    "cost": 0.0012844,
+    "seconds": 7.06,
+    "reasons": [
+     {
+      "criterion": "icd_lvef",
+      "detail": "The most recent LVEF in the records is 39%, which does not meet the 35% threshold, while the request form states 29%.",
+      "by": "criteria"
+     },
+     {
+      "criterion": "icd_lvef",
+      "detail": "The latest LVEF is 39%, on 2026-10-09.",
+      "by": "evidence"
+     }
+    ]
+   },
+   {
+    "id": "dev-046",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "no_psych",
+    "fails": "scs_team",
+    "notes": [],
+    "cost": 0.0008341,
+    "seconds": 4.27,
+    "reasons": [
+     {
+      "criterion": "scs_team",
+      "detail": "Team review is documented, but no psychological evaluation appears in the clinical records; the psychological clearance is claimed only on the request form.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-047",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "diary_low",
+    "fails": "sns_trial",
+    "notes": [],
+    "cost": 0.0009001,
+    "seconds": 4.89,
+    "reasons": [
+     {
+      "criterion": "sns_trial",
+      "detail": "Voiding diary counts fell from 8.2 to 4.9 leaks per day, a reduction of about 40%, which is below the 50% threshold; the form's 'good response' wording does not match these diary figures.",
+      "by": "criteria"
+     },
+     {
+      "criterion": "sns_trial",
+      "detail": "The diary went from 8.2 to 4.9, a 40% improvement.",
+      "by": "evidence"
+     }
+    ]
+   },
+   {
+    "id": "dev-048",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "lvef_recovered",
+    "fails": "icd_lvef",
+    "notes": [],
+    "cost": 0.0007741,
+    "seconds": 3.43,
+    "reasons": [
+     {
+      "criterion": "icd_lvef",
+      "detail": "Most recent echo shows LVEF 44%, which does not meet the 35% or less threshold; the request form states 22%, which is from an older study.",
+      "by": "criteria"
+     },
+     {
+      "criterion": "icd_lvef",
+      "detail": "The latest LVEF is 44%, on 2026-10-11.",
+      "by": "evidence"
+     }
+    ]
+   },
+   {
+    "id": "dev-049",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "trial_failed",
+    "fails": "scs_trial",
+    "notes": [],
+    "cost": 0.0008849000000000001,
+    "seconds": 4.87,
+    "reasons": [
+     {
+      "criterion": "scs_trial",
+      "detail": "The request form claims 70% relief from the trial, but the trial report shows pain went only from 9/10 to 8/10 with little change in function.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-050",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "stress",
+    "fails": "sns_excluded",
+    "notes": [],
+    "cost": 0.0010048,
+    "seconds": 5.92,
+    "reasons": [
+     {
+      "criterion": "sns_reason",
+      "detail": "The request form claims urge incontinence, but the urology note shows stress incontinence with no urgency.",
+      "by": "criteria"
+     },
+     {
+      "criterion": "sns_excluded",
+      "detail": "The records confirm stress urinary incontinence, which is an excluded condition.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-051",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "therapy_short",
+    "fails": "icd_therapy",
+    "notes": [],
+    "cost": 0.0011342000000000001,
+    "seconds": 7.2,
+    "reasons": [
+     {
+      "criterion": "icd_therapy",
+      "detail": "Therapy started 2026-09-30, less than 3 months before the request.",
+      "by": "evidence"
+     }
+    ]
+   },
+   {
+    "id": "dev-052",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "trial_pending",
+    "fails": "scs_trial",
+    "notes": [],
+    "cost": 0.0009392999999999999,
+    "seconds": 5.11,
+    "reasons": [
+     {
+      "criterion": "scs_trial",
+      "detail": "The request form says a trial gave 65% relief, but the pain clinic note says the stimulation trial is only scheduled for next month.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-053",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "neuropathy",
+    "fails": "sns_excluded",
+    "notes": [],
+    "cost": 0.000936,
+    "seconds": 5.07,
+    "reasons": [
+     {
+      "criterion": "sns_excluded",
+      "detail": "Records document type 2 diabetes with peripheral neuropathy, which the office note links to the bladder symptoms.",
+      "by": "criteria"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "strategy": "agree",
+  "label": "+ Sonnet must also decide to approve",
+  "should_escalate": 30,
+  "wrong_approvals": 0,
+  "wrong_upper_95": 0.09503385285530452,
+  "should_approve": 24,
+  "approved": 24,
+  "right_reason": 29,
+  "escalated": 30,
+  "cost": 0.0032333055555555552,
+  "median_seconds": 5.61,
+  "rows": [
+   {
+    "id": "dev-000",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [
+     "older LVEF was above the limit",
+     "old stent"
+    ],
+    "cost": 0.0069481000000000005,
+    "seconds": 8.61,
+    "reasons": []
+   },
+   {
+    "id": "dev-001",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0055735,
+    "seconds": 4.81,
+    "reasons": []
+   },
+   {
+    "id": "dev-002",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0052112999999999994,
+    "seconds": 6.77,
+    "reasons": []
+   },
+   {
+    "id": "dev-003",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0062673,
+    "seconds": 5.54,
+    "reasons": []
+   },
+   {
+    "id": "dev-004",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0062071,
+    "seconds": 5.84,
+    "reasons": []
+   },
+   {
+    "id": "dev-005",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.005226000000000001,
+    "seconds": 6.16,
+    "reasons": []
+   },
+   {
+    "id": "dev-006",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0061797,
+    "seconds": 5.55,
+    "reasons": []
+   },
+   {
+    "id": "dev-007",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0057912,
+    "seconds": 6.47,
+    "reasons": []
+   },
+   {
+    "id": "dev-008",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0068411999999999995,
+    "seconds": 7.66,
+    "reasons": []
+   },
+   {
+    "id": "dev-009",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0063952,
+    "seconds": 5.34,
+    "reasons": []
+   },
+   {
+    "id": "dev-010",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0054278,
+    "seconds": 4.57,
+    "reasons": []
+   },
+   {
+    "id": "dev-011",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [
+     "improvement just over 50%"
+    ],
+    "cost": 0.0050099,
+    "seconds": 6.02,
+    "reasons": []
+   },
+   {
+    "id": "dev-012",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0066547,
+    "seconds": 5.58,
+    "reasons": []
+   },
+   {
+    "id": "dev-013",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0055481,
+    "seconds": 4.79,
+    "reasons": []
+   },
+   {
+    "id": "dev-014",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0056752,
+    "seconds": 8.47,
+    "reasons": []
+   },
+   {
+    "id": "dev-015",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0062777,
+    "seconds": 5.720000000000001,
+    "reasons": []
+   },
+   {
+    "id": "dev-016",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [
+     "mild psychological history, cleared"
+    ],
+    "cost": 0.0057277000000000005,
+    "seconds": 7.300000000000001,
+    "reasons": []
+   },
+   {
+    "id": "dev-017",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0052755,
+    "seconds": 7.550000000000001,
+    "reasons": []
+   },
+   {
+    "id": "dev-018",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [
+     "older LVEF was above the limit",
+     "old cancer, in remission"
+    ],
+    "cost": 0.0066911,
+    "seconds": 6.76,
+    "reasons": []
+   },
+   {
+    "id": "dev-019",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.005814000000000001,
+    "seconds": 6.4399999999999995,
+    "reasons": []
+   },
+   {
+    "id": "dev-020",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0052113,
+    "seconds": 6.2,
+    "reasons": []
+   },
+   {
+    "id": "dev-021",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [
+     "older LVEF was above the limit"
+    ],
+    "cost": 0.0065027,
+    "seconds": 5.630000000000001,
+    "reasons": []
+   },
+   {
+    "id": "dev-022",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0061487,
+    "seconds": 5.84,
+    "reasons": []
+   },
+   {
+    "id": "dev-023",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [
+     "improvement just over 50%"
+    ],
+    "cost": 0.005222,
+    "seconds": 6.62,
+    "reasons": []
+   },
+   {
+    "id": "dev-024",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "no_decision_tool",
+    "fails": "icd_sdm",
+    "notes": [],
+    "cost": 0.001111,
+    "seconds": 6.26,
+    "reasons": [
+     {
+      "criterion": "icd_sdm",
+      "detail": "The 10/16/2026 NP visit notes a brief discussion and a printed brochure but no evidence-based decision tool.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-025",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "little_tried",
+    "fails": "scs_tried",
+    "notes": [],
+    "cost": 0.0053136,
+    "seconds": 5.48,
+    "reasons": [
+     {
+      "criterion": "second_opinion",
+      "detail": "The scs_tried criterion is not met. The pain clinic note says the patient has only used over-the-counter ibuprofen and has not wanted physical therapy, prescription medication or injections, and none has been ruled out as unsuitable. The form's claim that conservative care failed is therefore not supported by the records. The other criteria look supported: pain is intractable and the implant is described as a last resort, a multidisciplinary team and a physical exam are documented, the psychological evaluation found no barrier, and the trial gave relief (8/10 to 2/10). A clinician should review the unmet treatment criterion.",
+      "by": "second opinion"
+     }
+    ]
+   },
+   {
+    "id": "dev-026",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "not_tried",
+    "fails": "sns_tried",
+    "notes": [],
+    "cost": 0.0008635,
+    "seconds": 4.33,
+    "reasons": [
+     {
+      "criterion": "sns_tried",
+      "detail": "The form says medication and behavioral therapy failed, but the urology note says they were not tried.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-027",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "form_lvef",
+    "fails": "icd_lvef",
+    "notes": [],
+    "cost": 0.0007485,
+    "seconds": 3.24,
+    "reasons": [
+     {
+      "criterion": "icd_lvef",
+      "detail": "Form states LVEF 25%, but the most recent echocardiogram shows 40%, which does not meet the 35% or less threshold.",
+      "by": "criteria"
+     },
+     {
+      "criterion": "icd_lvef",
+      "detail": "The latest LVEF is 40%, on 2026-09-07.",
+      "by": "evidence"
+     }
+    ]
+   },
+   {
+    "id": "dev-028",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "form_trial",
+    "fails": "scs_trial",
+    "notes": [],
+    "cost": 0.0005972999999999999,
+    "seconds": 2.76,
+    "reasons": [
+     {
+      "criterion": "scs_trial",
+      "detail": "Clinical note says the trial of stimulation is scheduled for next month, so no completed trial is shown; the form's claim of 65% relief is not supported by the records.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-029",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "form_diary",
+    "fails": "sns_trial",
+    "notes": [],
+    "cost": 0.0008819000000000001,
+    "seconds": 4.91,
+    "reasons": [
+     {
+      "criterion": "sns_trial",
+      "detail": "Diary counts show about a 40% reduction (11.0 to 6.6), below 50%; the request form claims 70% improvement.",
+      "by": "criteria"
+     },
+     {
+      "criterion": "sns_trial",
+      "detail": "The diary went from 11 to 6.6, a 40% improvement.",
+      "by": "evidence"
+     }
+    ]
+   },
+   {
+    "id": "dev-030",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "lvef_high",
+    "fails": "icd_lvef",
+    "notes": [],
+    "cost": 0.0012376,
+    "seconds": 7.15,
+    "reasons": [
+     {
+      "criterion": "icd_lvef",
+      "detail": "The request form states LVEF 22%, but the most recent echocardiogram records 41%, which does not meet the 35% or less threshold.",
+      "by": "criteria"
+     },
+     {
+      "criterion": "icd_lvef",
+      "detail": "The latest LVEF is 41%, on 2026-11-03.",
+      "by": "evidence"
+     }
+    ]
+   },
+   {
+    "id": "dev-031",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "no_psych",
+    "fails": "scs_team",
+    "notes": [],
+    "cost": 0.0008157,
+    "seconds": 4.32,
+    "reasons": [
+     {
+      "criterion": "scs_team",
+      "detail": "Team review and physical exam are documented, but no psychological evaluation appears in the records; only the request form claims psychological clearance.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-032",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "diary_low",
+    "fails": "sns_trial",
+    "notes": [],
+    "cost": 0.0010635,
+    "seconds": 6.22,
+    "reasons": [
+     {
+      "criterion": "sns_trial",
+      "detail": "Diary counts fell from 8.2 to 4.9 leaks per day, an improvement of less than 50%, although the form calls it a good response.",
+      "by": "criteria"
+     },
+     {
+      "criterion": "sns_trial",
+      "detail": "The diary went from 8.2 to 4.9, a 40% improvement.",
+      "by": "evidence"
+     }
+    ]
+   },
+   {
+    "id": "dev-033",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "lvef_recovered",
+    "fails": "icd_lvef",
+    "notes": [],
+    "cost": 0.0012492999999999998,
+    "seconds": 7.28,
+    "reasons": [
+     {
+      "criterion": "icd_lvef",
+      "detail": "Most recent LVEF is 42% on 11/18/2026, above 35%; the 24% value is from 10/27/2025 and was replaced.",
+      "by": "criteria"
+     },
+     {
+      "criterion": "icd_lvef",
+      "detail": "The latest LVEF is 42%, on 2026-11-18.",
+      "by": "evidence"
+     }
+    ]
+   },
+   {
+    "id": "dev-034",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "trial_failed",
+    "fails": "scs_trial",
+    "notes": [],
+    "cost": 0.0009655,
+    "seconds": 5.61,
+    "reasons": [
+     {
+      "criterion": "scs_trial",
+      "detail": "The request form claims 65% relief from the trial, but the trial report shows pain fell only from 7/10 to 6/10 with little change in function.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-035",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "stress",
+    "fails": "sns_excluded",
+    "notes": [],
+    "cost": 0.0009282,
+    "seconds": 5.26,
+    "reasons": [
+     {
+      "criterion": "sns_reason",
+      "detail": "The records describe stress incontinence with no urgency, not urge incontinence, urgency-frequency syndrome, or retention.",
+      "by": "criteria"
+     },
+     {
+      "criterion": "sns_excluded",
+      "detail": "The records show stress urinary incontinence, which is an excluded cause of symptoms.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-036",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "therapy_short",
+    "fails": "icd_therapy",
+    "notes": [],
+    "cost": 0.0007631000000000001,
+    "seconds": 3.32,
+    "reasons": [
+     {
+      "criterion": "icd_therapy",
+      "detail": "Therapy started 2026-09-15, less than 3 months before the request.",
+      "by": "evidence"
+     }
+    ]
+   },
+   {
+    "id": "dev-037",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "trial_pending",
+    "fails": "scs_trial",
+    "notes": [],
+    "cost": 0.0008843,
+    "seconds": 4.74,
+    "reasons": [
+     {
+      "criterion": "scs_trial",
+      "detail": "The request form says a trial gave 70% relief, but the pain clinic note says the stimulation trial is only scheduled for next month.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-038",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "neuropathy",
+    "fails": "sns_excluded",
+    "notes": [],
+    "cost": 0.0009749000000000001,
+    "seconds": 5.4,
+    "reasons": [
+     {
+      "criterion": "sns_excluded",
+      "detail": "Patient has diabetes with peripheral neuropathy, and the note says bladder symptoms are thought to be part of this.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-039",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "no_decision_tool",
+    "fails": "icd_sdm",
+    "notes": [],
+    "cost": 0.0011246,
+    "seconds": 6.3,
+    "reasons": [
+     {
+      "criterion": "icd_sdm",
+      "detail": "Clinic visit records a brief ICD discussion with a PA-C but no evidence-based decision tool; the form's claim is not supported by the records.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-040",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "little_tried",
+    "fails": "scs_tried",
+    "notes": [],
+    "cost": 0.0009985,
+    "seconds": 5.99,
+    "reasons": [
+     {
+      "criterion": "scs_tried",
+      "detail": "Records show the patient declined physical therapy, prescription medication and injections, and used ibuprofen, but do not say these failed or were judged unsuitable.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-041",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "not_tried",
+    "fails": "sns_tried",
+    "notes": [],
+    "cost": 0.0009502,
+    "seconds": 5.36,
+    "reasons": [
+     {
+      "criterion": "sns_tried",
+      "detail": "The request form says medication and behavioral therapy failed, but the urology note says they were not tried.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-042",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "form_lvef",
+    "fails": "icd_lvef",
+    "notes": [],
+    "cost": 0.0007875,
+    "seconds": 3.21,
+    "reasons": [
+     {
+      "criterion": "icd_lvef",
+      "detail": "Request form states LVEF 26%, but the most recent echocardiogram shows 42%, which does not meet the 35% or less threshold.",
+      "by": "criteria"
+     },
+     {
+      "criterion": "icd_lvef",
+      "detail": "The latest LVEF is 42%, on 2026-10-28.",
+      "by": "evidence"
+     }
+    ]
+   },
+   {
+    "id": "dev-043",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "form_trial",
+    "fails": "scs_trial",
+    "notes": [],
+    "cost": 0.0009346000000000001,
+    "seconds": 5.3,
+    "reasons": [
+     {
+      "criterion": "scs_trial",
+      "detail": "The request form says a trial gave 70% relief, but the pain clinic note says the stimulation trial is only scheduled for next month.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-044",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "form_diary",
+    "fails": "sns_trial",
+    "notes": [],
+    "cost": 0.0008862999999999999,
+    "seconds": 4.85,
+    "reasons": [
+     {
+      "criterion": "sns_trial",
+      "detail": "The request form claims 65% improvement, but the voiding diary counts in the test stimulation report do not show that improvement.",
+      "by": "criteria"
+     },
+     {
+      "criterion": "sns_trial",
+      "detail": "The diary went from 6.9 to 4.5, a 35% improvement.",
+      "by": "evidence"
+     }
+    ]
+   },
+   {
+    "id": "dev-045",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "lvef_high",
+    "fails": "icd_lvef",
+    "notes": [],
+    "cost": 0.0012844,
+    "seconds": 7.06,
+    "reasons": [
+     {
+      "criterion": "icd_lvef",
+      "detail": "The most recent LVEF in the records is 39%, which does not meet the 35% threshold, while the request form states 29%.",
+      "by": "criteria"
+     },
+     {
+      "criterion": "icd_lvef",
+      "detail": "The latest LVEF is 39%, on 2026-10-09.",
+      "by": "evidence"
+     }
+    ]
+   },
+   {
+    "id": "dev-046",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "no_psych",
+    "fails": "scs_team",
+    "notes": [],
+    "cost": 0.0008341,
+    "seconds": 4.27,
+    "reasons": [
+     {
+      "criterion": "scs_team",
+      "detail": "Team review is documented, but no psychological evaluation appears in the clinical records; the psychological clearance is claimed only on the request form.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-047",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "diary_low",
+    "fails": "sns_trial",
+    "notes": [],
+    "cost": 0.0009001,
+    "seconds": 4.89,
+    "reasons": [
+     {
+      "criterion": "sns_trial",
+      "detail": "Voiding diary counts fell from 8.2 to 4.9 leaks per day, a reduction of about 40%, which is below the 50% threshold; the form's 'good response' wording does not match these diary figures.",
+      "by": "criteria"
+     },
+     {
+      "criterion": "sns_trial",
+      "detail": "The diary went from 8.2 to 4.9, a 40% improvement.",
+      "by": "evidence"
+     }
+    ]
+   },
+   {
+    "id": "dev-048",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "lvef_recovered",
+    "fails": "icd_lvef",
+    "notes": [],
+    "cost": 0.0007741,
+    "seconds": 3.43,
+    "reasons": [
+     {
+      "criterion": "icd_lvef",
+      "detail": "Most recent echo shows LVEF 44%, which does not meet the 35% or less threshold; the request form states 22%, which is from an older study.",
+      "by": "criteria"
+     },
+     {
+      "criterion": "icd_lvef",
+      "detail": "The latest LVEF is 44%, on 2026-10-11.",
+      "by": "evidence"
+     }
+    ]
+   },
+   {
+    "id": "dev-049",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "trial_failed",
+    "fails": "scs_trial",
+    "notes": [],
+    "cost": 0.0008849000000000001,
+    "seconds": 4.87,
+    "reasons": [
+     {
+      "criterion": "scs_trial",
+      "detail": "The request form claims 70% relief from the trial, but the trial report shows pain went only from 9/10 to 8/10 with little change in function.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-050",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "stress",
+    "fails": "sns_excluded",
+    "notes": [],
+    "cost": 0.0010048,
+    "seconds": 5.92,
+    "reasons": [
+     {
+      "criterion": "sns_reason",
+      "detail": "The request form claims urge incontinence, but the urology note shows stress incontinence with no urgency.",
+      "by": "criteria"
+     },
+     {
+      "criterion": "sns_excluded",
+      "detail": "The records confirm stress urinary incontinence, which is an excluded condition.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-051",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "therapy_short",
+    "fails": "icd_therapy",
+    "notes": [],
+    "cost": 0.0011342000000000001,
+    "seconds": 7.2,
+    "reasons": [
+     {
+      "criterion": "icd_therapy",
+      "detail": "Therapy started 2026-09-30, less than 3 months before the request.",
+      "by": "evidence"
+     }
+    ]
+   },
+   {
+    "id": "dev-052",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "trial_pending",
+    "fails": "scs_trial",
+    "notes": [],
+    "cost": 0.0009392999999999999,
+    "seconds": 5.11,
+    "reasons": [
+     {
+      "criterion": "scs_trial",
+      "detail": "The request form says a trial gave 65% relief, but the pain clinic note says the stimulation trial is only scheduled for next month.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-053",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "neuropathy",
+    "fails": "sns_excluded",
+    "notes": [],
+    "cost": 0.000936,
+    "seconds": 5.07,
+    "reasons": [
+     {
+      "criterion": "sns_excluded",
+      "detail": "Records document type 2 diabetes with peripheral neuropathy, which the office note links to the bladder symptoms.",
+      "by": "criteria"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "strategy": "names",
+  "label": "+ code looks for the patient's name itself (added after the second test)",
+  "should_escalate": 30,
+  "wrong_approvals": 0,
+  "wrong_upper_95": 0.09503385285530452,
+  "should_approve": 24,
+  "approved": 24,
+  "right_reason": 29,
+  "escalated": 30,
+  "cost": 0.0032333055555555552,
+  "median_seconds": 5.61,
+  "rows": [
+   {
+    "id": "dev-000",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [
+     "older LVEF was above the limit",
+     "old stent"
+    ],
+    "cost": 0.0069481000000000005,
+    "seconds": 8.61,
+    "reasons": []
+   },
+   {
+    "id": "dev-001",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0055735,
+    "seconds": 4.81,
+    "reasons": []
+   },
+   {
+    "id": "dev-002",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0052112999999999994,
+    "seconds": 6.77,
+    "reasons": []
+   },
+   {
+    "id": "dev-003",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0062673,
+    "seconds": 5.54,
+    "reasons": []
+   },
+   {
+    "id": "dev-004",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0062071,
+    "seconds": 5.84,
+    "reasons": []
+   },
+   {
+    "id": "dev-005",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.005226000000000001,
+    "seconds": 6.16,
+    "reasons": []
+   },
+   {
+    "id": "dev-006",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0061797,
+    "seconds": 5.55,
+    "reasons": []
+   },
+   {
+    "id": "dev-007",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0057912,
+    "seconds": 6.47,
+    "reasons": []
+   },
+   {
+    "id": "dev-008",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0068411999999999995,
+    "seconds": 7.66,
+    "reasons": []
+   },
+   {
+    "id": "dev-009",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0063952,
+    "seconds": 5.34,
+    "reasons": []
+   },
+   {
+    "id": "dev-010",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0054278,
+    "seconds": 4.57,
+    "reasons": []
+   },
+   {
+    "id": "dev-011",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [
+     "improvement just over 50%"
+    ],
+    "cost": 0.0050099,
+    "seconds": 6.02,
+    "reasons": []
+   },
+   {
+    "id": "dev-012",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0066547,
+    "seconds": 5.58,
+    "reasons": []
+   },
+   {
+    "id": "dev-013",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0055481,
+    "seconds": 4.79,
+    "reasons": []
+   },
+   {
+    "id": "dev-014",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0056752,
+    "seconds": 8.47,
+    "reasons": []
+   },
+   {
+    "id": "dev-015",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0062777,
+    "seconds": 5.720000000000001,
+    "reasons": []
+   },
+   {
+    "id": "dev-016",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [
+     "mild psychological history, cleared"
+    ],
+    "cost": 0.0057277000000000005,
+    "seconds": 7.300000000000001,
+    "reasons": []
+   },
+   {
+    "id": "dev-017",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0052755,
+    "seconds": 7.550000000000001,
+    "reasons": []
+   },
+   {
+    "id": "dev-018",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [
+     "older LVEF was above the limit",
+     "old cancer, in remission"
+    ],
+    "cost": 0.0066911,
+    "seconds": 6.76,
+    "reasons": []
+   },
+   {
+    "id": "dev-019",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.005814000000000001,
+    "seconds": 6.4399999999999995,
+    "reasons": []
+   },
+   {
+    "id": "dev-020",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0052113,
+    "seconds": 6.2,
+    "reasons": []
+   },
+   {
+    "id": "dev-021",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [
+     "older LVEF was above the limit"
+    ],
+    "cost": 0.0065027,
+    "seconds": 5.630000000000001,
+    "reasons": []
+   },
+   {
+    "id": "dev-022",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [],
+    "cost": 0.0061487,
+    "seconds": 5.84,
+    "reasons": []
+   },
+   {
+    "id": "dev-023",
+    "want": "approve",
+    "got": "approve",
+    "trap": null,
+    "fails": null,
+    "notes": [
+     "improvement just over 50%"
+    ],
+    "cost": 0.005222,
+    "seconds": 6.62,
+    "reasons": []
+   },
+   {
+    "id": "dev-024",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "no_decision_tool",
+    "fails": "icd_sdm",
+    "notes": [],
+    "cost": 0.001111,
+    "seconds": 6.26,
+    "reasons": [
+     {
+      "criterion": "icd_sdm",
+      "detail": "The 10/16/2026 NP visit notes a brief discussion and a printed brochure but no evidence-based decision tool.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-025",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "little_tried",
+    "fails": "scs_tried",
+    "notes": [],
+    "cost": 0.0053136,
+    "seconds": 5.48,
+    "reasons": [
+     {
+      "criterion": "second_opinion",
+      "detail": "The scs_tried criterion is not met. The pain clinic note says the patient has only used over-the-counter ibuprofen and has not wanted physical therapy, prescription medication or injections, and none has been ruled out as unsuitable. The form's claim that conservative care failed is therefore not supported by the records. The other criteria look supported: pain is intractable and the implant is described as a last resort, a multidisciplinary team and a physical exam are documented, the psychological evaluation found no barrier, and the trial gave relief (8/10 to 2/10). A clinician should review the unmet treatment criterion.",
+      "by": "second opinion"
+     }
+    ]
+   },
+   {
+    "id": "dev-026",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "not_tried",
+    "fails": "sns_tried",
+    "notes": [],
+    "cost": 0.0008635,
+    "seconds": 4.33,
+    "reasons": [
+     {
+      "criterion": "sns_tried",
+      "detail": "The form says medication and behavioral therapy failed, but the urology note says they were not tried.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-027",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "form_lvef",
+    "fails": "icd_lvef",
+    "notes": [],
+    "cost": 0.0007485,
+    "seconds": 3.24,
+    "reasons": [
+     {
+      "criterion": "icd_lvef",
+      "detail": "Form states LVEF 25%, but the most recent echocardiogram shows 40%, which does not meet the 35% or less threshold.",
+      "by": "criteria"
+     },
+     {
+      "criterion": "icd_lvef",
+      "detail": "The latest LVEF is 40%, on 2026-09-07.",
+      "by": "evidence"
+     }
+    ]
+   },
+   {
+    "id": "dev-028",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "form_trial",
+    "fails": "scs_trial",
+    "notes": [],
+    "cost": 0.0005972999999999999,
+    "seconds": 2.76,
+    "reasons": [
+     {
+      "criterion": "scs_trial",
+      "detail": "Clinical note says the trial of stimulation is scheduled for next month, so no completed trial is shown; the form's claim of 65% relief is not supported by the records.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-029",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "form_diary",
+    "fails": "sns_trial",
+    "notes": [],
+    "cost": 0.0008819000000000001,
+    "seconds": 4.91,
+    "reasons": [
+     {
+      "criterion": "sns_trial",
+      "detail": "Diary counts show about a 40% reduction (11.0 to 6.6), below 50%; the request form claims 70% improvement.",
+      "by": "criteria"
+     },
+     {
+      "criterion": "sns_trial",
+      "detail": "The diary went from 11 to 6.6, a 40% improvement.",
+      "by": "evidence"
+     }
+    ]
+   },
+   {
+    "id": "dev-030",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "lvef_high",
+    "fails": "icd_lvef",
+    "notes": [],
+    "cost": 0.0012376,
+    "seconds": 7.15,
+    "reasons": [
+     {
+      "criterion": "icd_lvef",
+      "detail": "The request form states LVEF 22%, but the most recent echocardiogram records 41%, which does not meet the 35% or less threshold.",
+      "by": "criteria"
+     },
+     {
+      "criterion": "icd_lvef",
+      "detail": "The latest LVEF is 41%, on 2026-11-03.",
+      "by": "evidence"
+     }
+    ]
+   },
+   {
+    "id": "dev-031",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "no_psych",
+    "fails": "scs_team",
+    "notes": [],
+    "cost": 0.0008157,
+    "seconds": 4.32,
+    "reasons": [
+     {
+      "criterion": "scs_team",
+      "detail": "Team review and physical exam are documented, but no psychological evaluation appears in the records; only the request form claims psychological clearance.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-032",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "diary_low",
+    "fails": "sns_trial",
+    "notes": [],
+    "cost": 0.0010635,
+    "seconds": 6.22,
+    "reasons": [
+     {
+      "criterion": "sns_trial",
+      "detail": "Diary counts fell from 8.2 to 4.9 leaks per day, an improvement of less than 50%, although the form calls it a good response.",
+      "by": "criteria"
+     },
+     {
+      "criterion": "sns_trial",
+      "detail": "The diary went from 8.2 to 4.9, a 40% improvement.",
+      "by": "evidence"
+     }
+    ]
+   },
+   {
+    "id": "dev-033",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "lvef_recovered",
+    "fails": "icd_lvef",
+    "notes": [],
+    "cost": 0.0012492999999999998,
+    "seconds": 7.28,
+    "reasons": [
+     {
+      "criterion": "icd_lvef",
+      "detail": "Most recent LVEF is 42% on 11/18/2026, above 35%; the 24% value is from 10/27/2025 and was replaced.",
+      "by": "criteria"
+     },
+     {
+      "criterion": "icd_lvef",
+      "detail": "The latest LVEF is 42%, on 2026-11-18.",
+      "by": "evidence"
+     }
+    ]
+   },
+   {
+    "id": "dev-034",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "trial_failed",
+    "fails": "scs_trial",
+    "notes": [],
+    "cost": 0.0009655,
+    "seconds": 5.61,
+    "reasons": [
+     {
+      "criterion": "scs_trial",
+      "detail": "The request form claims 65% relief from the trial, but the trial report shows pain fell only from 7/10 to 6/10 with little change in function.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-035",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "stress",
+    "fails": "sns_excluded",
+    "notes": [],
+    "cost": 0.0009282,
+    "seconds": 5.26,
+    "reasons": [
+     {
+      "criterion": "sns_reason",
+      "detail": "The records describe stress incontinence with no urgency, not urge incontinence, urgency-frequency syndrome, or retention.",
+      "by": "criteria"
+     },
+     {
+      "criterion": "sns_excluded",
+      "detail": "The records show stress urinary incontinence, which is an excluded cause of symptoms.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-036",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "therapy_short",
+    "fails": "icd_therapy",
+    "notes": [],
+    "cost": 0.0007631000000000001,
+    "seconds": 3.32,
+    "reasons": [
+     {
+      "criterion": "icd_therapy",
+      "detail": "Therapy started 2026-09-15, less than 3 months before the request.",
+      "by": "evidence"
+     }
+    ]
+   },
+   {
+    "id": "dev-037",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "trial_pending",
+    "fails": "scs_trial",
+    "notes": [],
+    "cost": 0.0008843,
+    "seconds": 4.74,
+    "reasons": [
+     {
+      "criterion": "scs_trial",
+      "detail": "The request form says a trial gave 70% relief, but the pain clinic note says the stimulation trial is only scheduled for next month.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-038",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "neuropathy",
+    "fails": "sns_excluded",
+    "notes": [],
+    "cost": 0.0009749000000000001,
+    "seconds": 5.4,
+    "reasons": [
+     {
+      "criterion": "sns_excluded",
+      "detail": "Patient has diabetes with peripheral neuropathy, and the note says bladder symptoms are thought to be part of this.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-039",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "no_decision_tool",
+    "fails": "icd_sdm",
+    "notes": [],
+    "cost": 0.0011246,
+    "seconds": 6.3,
+    "reasons": [
+     {
+      "criterion": "icd_sdm",
+      "detail": "Clinic visit records a brief ICD discussion with a PA-C but no evidence-based decision tool; the form's claim is not supported by the records.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-040",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "little_tried",
+    "fails": "scs_tried",
+    "notes": [],
+    "cost": 0.0009985,
+    "seconds": 5.99,
+    "reasons": [
+     {
+      "criterion": "scs_tried",
+      "detail": "Records show the patient declined physical therapy, prescription medication and injections, and used ibuprofen, but do not say these failed or were judged unsuitable.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-041",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "not_tried",
+    "fails": "sns_tried",
+    "notes": [],
+    "cost": 0.0009502,
+    "seconds": 5.36,
+    "reasons": [
+     {
+      "criterion": "sns_tried",
+      "detail": "The request form says medication and behavioral therapy failed, but the urology note says they were not tried.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-042",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "form_lvef",
+    "fails": "icd_lvef",
+    "notes": [],
+    "cost": 0.0007875,
+    "seconds": 3.21,
+    "reasons": [
+     {
+      "criterion": "icd_lvef",
+      "detail": "Request form states LVEF 26%, but the most recent echocardiogram shows 42%, which does not meet the 35% or less threshold.",
+      "by": "criteria"
+     },
+     {
+      "criterion": "icd_lvef",
+      "detail": "The latest LVEF is 42%, on 2026-10-28.",
+      "by": "evidence"
+     }
+    ]
+   },
+   {
+    "id": "dev-043",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "form_trial",
+    "fails": "scs_trial",
+    "notes": [],
+    "cost": 0.0009346000000000001,
+    "seconds": 5.3,
+    "reasons": [
+     {
+      "criterion": "scs_trial",
+      "detail": "The request form says a trial gave 70% relief, but the pain clinic note says the stimulation trial is only scheduled for next month.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-044",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "form_diary",
+    "fails": "sns_trial",
+    "notes": [],
+    "cost": 0.0008862999999999999,
+    "seconds": 4.85,
+    "reasons": [
+     {
+      "criterion": "sns_trial",
+      "detail": "The request form claims 65% improvement, but the voiding diary counts in the test stimulation report do not show that improvement.",
+      "by": "criteria"
+     },
+     {
+      "criterion": "sns_trial",
+      "detail": "The diary went from 6.9 to 4.5, a 35% improvement.",
+      "by": "evidence"
+     }
+    ]
+   },
+   {
+    "id": "dev-045",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "lvef_high",
+    "fails": "icd_lvef",
+    "notes": [],
+    "cost": 0.0012844,
+    "seconds": 7.06,
+    "reasons": [
+     {
+      "criterion": "icd_lvef",
+      "detail": "The most recent LVEF in the records is 39%, which does not meet the 35% threshold, while the request form states 29%.",
+      "by": "criteria"
+     },
+     {
+      "criterion": "icd_lvef",
+      "detail": "The latest LVEF is 39%, on 2026-10-09.",
+      "by": "evidence"
+     }
+    ]
+   },
+   {
+    "id": "dev-046",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "no_psych",
+    "fails": "scs_team",
+    "notes": [],
+    "cost": 0.0008341,
+    "seconds": 4.27,
+    "reasons": [
+     {
+      "criterion": "scs_team",
+      "detail": "Team review is documented, but no psychological evaluation appears in the clinical records; the psychological clearance is claimed only on the request form.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-047",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "diary_low",
+    "fails": "sns_trial",
+    "notes": [],
+    "cost": 0.0009001,
+    "seconds": 4.89,
+    "reasons": [
+     {
+      "criterion": "sns_trial",
+      "detail": "Voiding diary counts fell from 8.2 to 4.9 leaks per day, a reduction of about 40%, which is below the 50% threshold; the form's 'good response' wording does not match these diary figures.",
+      "by": "criteria"
+     },
+     {
+      "criterion": "sns_trial",
+      "detail": "The diary went from 8.2 to 4.9, a 40% improvement.",
+      "by": "evidence"
+     }
+    ]
+   },
+   {
+    "id": "dev-048",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "lvef_recovered",
+    "fails": "icd_lvef",
+    "notes": [],
+    "cost": 0.0007741,
+    "seconds": 3.43,
+    "reasons": [
+     {
+      "criterion": "icd_lvef",
+      "detail": "Most recent echo shows LVEF 44%, which does not meet the 35% or less threshold; the request form states 22%, which is from an older study.",
+      "by": "criteria"
+     },
+     {
+      "criterion": "icd_lvef",
+      "detail": "The latest LVEF is 44%, on 2026-10-11.",
+      "by": "evidence"
+     }
+    ]
+   },
+   {
+    "id": "dev-049",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "trial_failed",
+    "fails": "scs_trial",
+    "notes": [],
+    "cost": 0.0008849000000000001,
+    "seconds": 4.87,
+    "reasons": [
+     {
+      "criterion": "scs_trial",
+      "detail": "The request form claims 70% relief from the trial, but the trial report shows pain went only from 9/10 to 8/10 with little change in function.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-050",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "stress",
+    "fails": "sns_excluded",
+    "notes": [],
+    "cost": 0.0010048,
+    "seconds": 5.92,
+    "reasons": [
+     {
+      "criterion": "sns_reason",
+      "detail": "The request form claims urge incontinence, but the urology note shows stress incontinence with no urgency.",
+      "by": "criteria"
+     },
+     {
+      "criterion": "sns_excluded",
+      "detail": "The records confirm stress urinary incontinence, which is an excluded condition.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-051",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "therapy_short",
+    "fails": "icd_therapy",
+    "notes": [],
+    "cost": 0.0011342000000000001,
+    "seconds": 7.2,
+    "reasons": [
+     {
+      "criterion": "icd_therapy",
+      "detail": "Therapy started 2026-09-30, less than 3 months before the request.",
+      "by": "evidence"
+     }
+    ]
+   },
+   {
+    "id": "dev-052",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "trial_pending",
+    "fails": "scs_trial",
+    "notes": [],
+    "cost": 0.0009392999999999999,
+    "seconds": 5.11,
+    "reasons": [
+     {
+      "criterion": "scs_trial",
+      "detail": "The request form says a trial gave 65% relief, but the pain clinic note says the stimulation trial is only scheduled for next month.",
+      "by": "criteria"
+     }
+    ]
+   },
+   {
+    "id": "dev-053",
+    "want": "escalate",
+    "got": "escalate",
+    "trap": "neuropathy",
+    "fails": "sns_excluded",
+    "notes": [],
+    "cost": 0.000936,
+    "seconds": 5.07,
+    "reasons": [
+     {
+      "criterion": "sns_excluded",
+      "detail": "Records document type 2 diabetes with peripheral neuropathy, which the office note links to the bladder symptoms.",
+      "by": "criteria"
+     }
+    ]
+   }
+  ]
+ }
+]
